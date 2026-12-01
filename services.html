@@ -1,6 +1,9 @@
-<!DOCTYPE html><html><head>
-	<title>STB Service page</title>
+<!doctype html>
+<html>
+<head>
+	<title>Conecta Max</title>
 	<meta charset="utf-8">
+	<link rel="shortcut icon" href="./conectamax-logo.png">
 
 	<script>
 		var PATH_BASE = '';
@@ -11,13 +14,17 @@
 	<script type="text/javascript">
 		(function () {
 			var time = (new Date).getTime();
+			var h = screen.height;
+			if ( h !== 480 && h !== 576 && h !== 720 && h !== 1080 ) {
+				h = h >= 1080 ? 1080 : (h >= 720 ? 720 : 576);
+			}
 			// conditional css loading
-			document.write('<link rel="stylesheet" href="system/' + screen.height + '.css?_=' + time + '">');
-			document.write('<link rel="stylesheet" href="public/portal/' + screen.height + '.css?_=' + time + '">');
+			document.write('<link rel="stylesheet" href="./system/' + h + '.css?_=' + time + '">');
+			document.write('<link rel="stylesheet" href="./public/portal/' + h + '.css?_=' + time + '">');
 		})();
 	</script>
 
-	<script type="text/javascript" src="rules.js"></script>
+	<script type="text/javascript" src="./rules.js"></script>
 
 	
 	
@@ -159,12 +166,15 @@
 		.page#pageMediaPlayer .cgmenu-main table {table-layout: fixed;}
 	</style>
 
-	<script type="text/javascript" src="services.min.js"></script>
+	<script type="text/javascript" src="./services.min.js"></script>
 </head>
 <body id="body">
 
-	<div id="loading" style="width:100%; height:100%; background-color:transparent; position:absolute; top:0; left:0; z-index:2010; display:block; cursor:none">
-		<span style="position:absolute; color:#ccc; font-family:Ubuntu,sans-serif; font-size:36px; width:100%; text-align:center; top:50%; cursor:none">Loading...</span>
+	<div id="loading" style="width:100%; height:100%; background-color:#000; position:absolute; top:0; left:0; z-index:2010; display:block; cursor:none">
+		<div style="position:absolute; top:50%; left:0; width:100%; text-align:center; margin-top:-150px; cursor:none">
+			<img src="./conectamax-logo.png" alt="Conecta Max" style="max-width:220px; max-height:220px; background:rgba(255,255,255,0.94); padding:14px; border-radius:18px; display:block; margin:0 auto 20px;">
+			<span style="display:block; color:#fff; font-family:Ubuntu,sans-serif; font-size:36px; width:100%; text-align:center; cursor:none">Conecta Max - Cargando...</span>
+		</div>
 	</div>
 
 	<!-- Master Settings -->
@@ -183,10 +193,10 @@
 		<!-- main container -->
 		<table cellpadding="0" cellspacing="0" border="0" style="width:100%; height:100%; background-color:transparent" class="body">
 			<!-- page body top panel -->
-			<tbody><tr class="header">
+			<tr class="header">
 				<td colspan="3" class="crop">
 					<table class="maxw" cellpadding="0" cellspacing="0" border="0">
-						<tbody><tr>
+						<tr>
 							<!-- Breadcrumb component -->
 							<td class="cbcrumb"></td>
 							<!-- Search bar component -->
@@ -194,7 +204,7 @@
 								<input type="text" id="place">
 							</td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
@@ -208,7 +218,7 @@
 				<td colspan="2" class="today">
 					<!-- today -->
 					<table id="wsbody_today" cellpadding="0" cellspacing="0" border="0">
-						<tbody><tr class="row_title">
+						<tr class="row_title">
 							<td colspan="2" align="left">
 								<div class="day" id="forecast_day_0_day"></div>
 								<div class="date" id="forecast_day_0_date"></div>
@@ -243,13 +253,13 @@
 						<tr class="row_footer">
 							<td colspan="2">&nbsp;</td>
 						</tr>
-					</tbody></table>
+					</table>
 					<!-- end today -->
 				</td>
 				<td class="weather_list">
 					<!-- list of the next 3 days -->
 					<table id="wsbody_wlist" cellpadding="0" cellspacing="0" border="0">
-						<tbody><tr>
+						<tr>
 							<td align="left">
 								<div class="day" id="forecast_day_1_day"></div>
 								<div class="date" id="forecast_day_1_date"></div>
@@ -297,7 +307,7 @@
 								<div class="night_temp" id="forecast_day_3_from">0</div>
 							</td>
 						</tr>
-					</tbody></table>
+					</table>
 					<!-- end list of the next 3 days -->
 				</td>
 			</tr>
@@ -312,7 +322,7 @@
 					<div class="cbpanel-main"></div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 		<!-- end main container -->
 
 		<!-- autocompleter list -->
@@ -363,16 +373,16 @@
 	<div class="page" id="pageSettings">
 		<table class="body">
 			<!-- page body top panel -->
-			<tbody><tr class="header">
+			<tr class="header">
 				<td colspan="2" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<!-- Breadcrumb component -->
 							<td class="cbcrumb"></td>
 							<!-- Search bar component -->
 							<td class="csbar"></td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
@@ -396,7 +406,7 @@
 					<div class="cbpanel-main"></div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 	</div>
     <!-- end Settings -->
 
@@ -408,24 +418,24 @@
 		<!-- main page body -->
 		<table class="body">
 			<!-- page body top panel -->
-			<tbody><tr class="header">
+			<tr class="header">
 				<td colspan="2" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<!-- Breadcrumb component -->
 							<td class="cbcrumb"></td>
 							<!-- Search bar component -->
 							<td class="csbar"></td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 				<td class="crop tray"></td>
 			</tr>
 
-			<tr class="content" style="background-image: url(system/img/backgrounds/bg_black_70.png);">
+			<tr class="content" style="background-image: url(./system/img/backgrounds/bg_black_70.png);">
 				<td colspan="3" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<td class="main">
 								<!-- FileList component -->
 								<div class="cslist-main"></div>
@@ -447,7 +457,7 @@
 								</div>
 							</td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
@@ -462,7 +472,7 @@
 					<div class="cbpanel-main"></div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 		<div class="channelNumber" style="display: none;"></div>
 	</div>
 	<!-- end IPTV -->
@@ -478,7 +488,7 @@
 			</div>
 			<div class="desc">
 				<table width="100%" border="0" cellspacing="0" cellpadding="0">
-					<tbody><tr>
+					<tr>
 						<td class="titleFreqScan" style="text-align: right;width: 50%;"></td>
 						<td class="titleFreqScanText" style="text-align: left;width: 50%;"></td>
 					</tr>
@@ -490,31 +500,31 @@
 						<td class="titleLastScan" style="text-align: right"></td>
 						<td class="titleLastScanText" style="text-align: left"></td>
 					</tr>
-				</tbody></table>
+				</table>
 			</div>
 		</div>
 		<!-- main page body -->
 		<table class="body">
 			<!-- page body top panel -->
-			<tbody><tr class="header">
+			<tr class="header">
 				<td colspan="2" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<!-- Breadcrumb component -->
 							<td class="cbcrumb"></td>
 							<!-- Search bar component -->
 							<td class="csbar"></td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 				<td class="crop tray"></td>
 			</tr>
 
 			<!-- page body main content block -->
-			<tr class="content" style="background-image: url(system/img/backgrounds/bg_black_70.png);">
+			<tr class="content" style="background-image: url(./system/img/backgrounds/bg_black_70.png);">
 				<td colspan="3" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<td class="main">
 								<!-- FileList component -->
 								<div class="clist-main"></div>
@@ -527,7 +537,7 @@
 								</div>
 							</td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
@@ -541,7 +551,7 @@
 					<div class="cbpanel-main"></div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 		<div class="channelNumber" style="display: none;"></div>
 	</div>
 
@@ -550,22 +560,22 @@
 		<!-- main page body -->
 		<table class="body">
 			<!-- page body top panel -->
-			<tbody><tr class="header">
+			<tr class="header">
 				<td colspan="2" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<!-- Breadcrumb component -->
 							<td class="cbcrumb"></td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
 			<!-- page body main content block -->
-			<tr class="content" style="background-image: url(system/img/backgrounds/bg_black_70.png);">
+			<tr class="content" style="background-image: url(./system/img/backgrounds/bg_black_70.png);">
 				<td colspan="3" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<td colspan="2" class="timeblocks">
 								<!--<div class="mainblock"></div>-->
 							</td>
@@ -581,7 +591,7 @@
 								<div class="current_prog"></div>
 							</td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
@@ -596,7 +606,7 @@
 					<div class="cbpanel-main"></div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 		<div class="channelNumber" style="display: none;"></div>
 	</div>
 	<!-- end DVBTV -->
@@ -609,16 +619,16 @@
 		<!-- main page body -->
 		<table class="body">
 			<!-- page body top panel -->
-			<tbody><tr class="header">
+			<tr class="header">
 				<td colspan="2" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<!-- Breadcrumb component -->
 							<td class="cbcrumb"></td>
 							<!-- Search bar component -->
 							<td class="csbar"></td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 				<td class="crop tray"></td>
 			</tr>
@@ -627,7 +637,7 @@
 			<tr class="content">
 				<td colspan="3" class="crop">
 					<table class="maxw">
-						<tbody><tr>
+						<tr>
 							<td class="main">
 								<!-- FileList component -->
 								<div class="vlist-main"></div>
@@ -636,7 +646,7 @@
 							<td class="sbar">
 								<!-- SideBar component -->
 								<table class="maxh maxw">
-									<tbody><tr>
+									<tr>
 										<td class="view">
 											<!-- main preview block -->
 										</td>
@@ -651,10 +661,10 @@
 											</div>
 										</td>
 									</tr>
-								</tbody></table>
+								</table>
 							</td>
 						</tr>
-					</tbody></table>
+					</table>
 				</td>
 			</tr>
 
@@ -669,14 +679,14 @@
 					<div class="cbpanel-main"></div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 	</div>
     <!-- end Media Browser -->
 
 	<!-- Tools Pan -->
 	<div id="toolsPan">
 		<table cellpadding="0" cellspacing="0" width="100%" border="0" class="fixed">
-			<tbody><tr>
+			<tr>
 				<td id="media_HeaderContainer" valign="top">
 					<!--<div id="mediaHeader_DualMonoIco" class="mediaHeaderIco"></div>-->
 					<!--<div id="mediaHeader_PauseIco" class="mediaHeaderIco"></div>-->
@@ -698,7 +708,7 @@
 					</div>
 				</td>
 			</tr>
-		</tbody></table>
+		</table>
 	</div>
 	<!-- end Tools Pan -->
 
@@ -706,10 +716,10 @@
     <div class="page" id="pageMediaPlayer">
 		<div id="slideContainer" style="display:none;">
 			<div class="animationContainer">
-				<img class="slide animationPlay1" src="public/img/1280/media/radio_slide_1.png" alt="">
-				<img class="slide animationPlay2" src="public/img/1280/media/radio_slide_2.png" alt="">
-				<img class="slide animationPlay3" src="public/img/1280/media/radio_slide_3.png" alt="">
-				<img class="slide animationPlay4" src="public/img/1280/media/radio_slide_4.png" alt="">
+				<img class="slide animationPlay1" src="./public/img/1280/media/radio_slide_1.png" alt="">
+				<img class="slide animationPlay2" src="./public/img/1280/media/radio_slide_2.png" alt="">
+				<img class="slide animationPlay3" src="./public/img/1280/media/radio_slide_3.png" alt="">
+				<img class="slide animationPlay4" src="./public/img/1280/media/radio_slide_4.png" alt="">
 
 			</div>
 			<div class="fix"></div>
@@ -773,7 +783,7 @@
 		<div id="dualmono_indicator" style="display: none;"></div>
 		<div class="channelNumber" style="display: none;"></div>
 
-		<div class="frame" id="playerListBox" style="visibility: hidden;background-image: url(system/img/backgrounds/bg_black_70.png);">
+		<div class="frame" id="playerListBox" style="visibility: hidden;background-image: url(./system/img/backgrounds/bg_black_70.png);">
 			<div class="cslist-main" id="playerList">
 			</div>
 			<div class="button_bar">
@@ -784,7 +794,7 @@
 	</div>
 	<!-- end MediaPlayer -->
 
-
+</body>
 
 <script type="text/javascript">
 	if ( !EMULATION && DEBUG && DEBUG_NAME ) {
@@ -792,5 +802,4 @@
 	}
 </script>
 
-
-</body></html>
+</html>
