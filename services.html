@@ -81,6 +81,7 @@
 	
 	
 	
+	
 
 	<!--<script type="text/javascript" src="https://maps.googleapis.com/maps/api/js?v=3.exp&sensor=false&libraries=places,weather&scale=2&language=en"></script>-->
 
@@ -164,16 +165,112 @@
 		   looks like a browser bug
 		 */
 		.page#pageMediaPlayer .cgmenu-main table {table-layout: fixed;}
+		/* ---- Conecta Max Cable TV theme ---- */
+		.splash { position:fixed; top:0; left:0; right:0; bottom:0; width:100%; height:100%; z-index:2010; display:table; cursor:none; background:#060c1a; background:-webkit-radial-gradient(50% 42%, ellipse cover, #142850 0%, #070d1c 62%, #03060f 100%); background:radial-gradient(ellipse at 50% 42%, #142850 0%, #070d1c 62%, #03060f 100%); overflow:hidden; }
+		.splashInner { display:table-cell; vertical-align:middle; text-align:center; position:relative; }
+		.splashGlow { position:absolute; top:50%; left:50%; width:56vh; height:56vh; margin-left:-28vh; margin-top:-32vh; border-radius:50%; -webkit-border-radius:50%; background:-webkit-radial-gradient(circle, rgba(0,180,255,0.28) 0%, rgba(255,194,14,0.12) 45%, rgba(0,0,0,0) 72%); background:radial-gradient(circle, rgba(0,180,255,0.28) 0%, rgba(255,194,14,0.12) 45%, rgba(0,0,0,0) 72%); -webkit-animation:splashGlow 3.2s ease-in-out infinite; animation:splashGlow 3.2s ease-in-out infinite; }
+		.splashLogoWrap { position:relative; display:inline-block; padding:2.4vh 3.5vw; border-radius:2.2vh; -webkit-border-radius:2.2vh; background:rgba(255,255,255,0.96); box-shadow:0 1.4vh 5vh rgba(0,180,255,0.35); -webkit-animation:splashIn 0.9s ease-out both; animation:splashIn 0.9s ease-out both; }
+		.splashLogo { position:relative; display:block; width:44vw; max-width:520px; height:auto; max-height:36vh; }
+		.splashBar { position:relative; width:30vw; max-width:420px; height:0.7vh; margin:5vh auto 0 auto; border-radius:1vh; -webkit-border-radius:1vh; background:rgba(255,255,255,0.14); overflow:hidden; }
+		.splashBar span { display:block; width:42%; height:100%; border-radius:1vh; -webkit-border-radius:1vh; background:-webkit-linear-gradient(left, #00b4ff, #ffc20e); background:linear-gradient(90deg, #00b4ff, #ffc20e); -webkit-animation:splashSweep 1.5s ease-in-out infinite; animation:splashSweep 1.5s ease-in-out infinite; }
+		.splashText { position:relative; margin-top:2.4vh; font-size:2.6vh; font-weight:bold; letter-spacing:0.22vh; color:#d8e6ff; }
+		@-webkit-keyframes splashIn { from { opacity:0; -webkit-transform:scale(0.9); } to { opacity:1; -webkit-transform:scale(1); } }
+		@keyframes splashIn { from { opacity:0; transform:scale(0.9); } to { opacity:1; transform:scale(1); } }
+		@-webkit-keyframes splashGlow { 0%,100% { -webkit-transform:scale(0.92); opacity:0.65; } 50% { -webkit-transform:scale(1.08); opacity:1; } }
+		@keyframes splashGlow { 0%,100% { transform:scale(0.92); opacity:0.65; } 50% { transform:scale(1.08); opacity:1; } }
+		@-webkit-keyframes splashSweep { 0% { -webkit-transform:translateX(-110%); } 100% { -webkit-transform:translateX(260%); } }
+		@keyframes splashSweep { 0% { transform:translateX(-110%); } 100% { transform:translateX(260%); } }
+
+		/* ---- Hide raw .m3u8 URLs everywhere ---- */
+		.page#pageTVChannels .content .content_right .prog_name.URL,
+		#pageTVChannels .prog_name.URL { display:none !important; height:0 !important; margin:0 !important; overflow:hidden !important; }
+
+		/* ---- Cable TV Channel List / Guide Page ---- */
+		.page#pageTVChannels .body .header { background:#091329 !important; background:-webkit-linear-gradient(top, #102044 0%, #091329 100%) !important; background:linear-gradient(180deg, #102044 0%, #091329 100%) !important; border-bottom:2px solid #00b4ff; }
+		.page#pageTVChannels .body tr.content { background:rgba(7, 13, 28, 0.88) !important; }
+		.page#pageTVChannels .body .footer { background:#091329 !important; background:-webkit-linear-gradient(top, #091329 0%, #050b18 100%) !important; background:linear-gradient(180deg, #091329 0%, #050b18 100%) !important; border-top:1px solid rgba(0, 180, 255, 0.38); }
+		.page#pageTVChannels .content .cslist-main a { border-bottom:1px solid rgba(255,255,255,0.06); border-radius:6px; -webkit-border-radius:6px; color:#e6eefc; }
+		.page#pageTVChannels .content .cslist-main a.focused { background-image:none !important; background:#0077ff !important; background:-webkit-linear-gradient(left, #0b5ed7 0%, #009dff 70%, #00b4ff 100%) !important; background:linear-gradient(90deg, #0b5ed7 0%, #009dff 70%, #00b4ff 100%) !important; color:#fff !important; box-shadow:0 0 18px rgba(0, 180, 255, 0.45); }
+		.page#pageTVChannels .content .cslist-main a.marked { background-image:none !important; background:rgba(255, 194, 14, 0.16) !important; }
+		.page#pageTVChannels .content .cslist-main a.focused.marked { background-image:none !important; background:-webkit-linear-gradient(left, #d99b00 0%, #ffc20e 100%) !important; background:linear-gradient(90deg, #d99b00 0%, #ffc20e 100%) !important; color:#091124 !important; }
+		.page#pageTVChannels .content .cslist-main a .number { color:#ffc20e !important; font-weight:bold; }
+		.page#pageTVChannels .content .cslist-main a.focused .number { color:#fff !important; text-shadow:0 1px 2px rgba(0,0,0,0.5); }
+		.page#pageTVChannels .content .cslist-main a.focused.marked .number { color:#091124 !important; }
+		.page#pageTVChannels .content .content_right { background:rgba(10, 19, 41, 0.84) !important; border-left:2px solid rgba(0, 180, 255, 0.4); }
+		.page#pageTVChannels .content .content_right .title { border-left:solid 3px #00b4ff !important; color:#fff; font-weight:bold; }
+		.page#pageTVChannels .content .content_right .channelMeta { margin:14px 0; line-height:1.45; }
+		.cmBadgeNum { display:inline-block; padding:4px 12px; margin-right:8px; border-radius:5px; -webkit-border-radius:5px; background:#ffc20e; color:#081022; font-weight:bold; font-size:0.85em; }
+		.cmBadgeLive { display:inline-block; padding:4px 10px; border-radius:5px; -webkit-border-radius:5px; background:#e11d48; color:#fff; font-weight:bold; font-size:0.8em; }
+		.cmMetaGroup { margin-top:12px; font-size:0.9em; color:#b8c7e0; }
+		.cmMetaGroup b { color:#00c8ff; }
+		.cmMetaHint { margin-top:12px; font-size:0.78em; color:#8ca0c4; }
+
+		/* ---- Cable-style channel zapping banner ---- */
+		.cableBanner { position:absolute; left:3vw; right:3vw; bottom:3.5vh; width:94vw; display:table; table-layout:fixed; box-sizing:border-box; -webkit-box-sizing:border-box; background:#09142c; background:-webkit-linear-gradient(left, rgba(7,14,32,0.96) 0%, rgba(13,27,58,0.94) 65%, rgba(9,20,44,0.96) 100%); background:linear-gradient(90deg, rgba(7,14,32,0.96) 0%, rgba(13,27,58,0.94) 65%, rgba(9,20,44,0.96) 100%); border:2px solid rgba(0,180,255,0.55); border-top:4px solid #00b4ff; border-radius:1.4vh; -webkit-border-radius:1.4vh; box-shadow:0 1vh 3.5vh rgba(0,0,0,0.75); z-index:50; font-family:Ubuntu,sans-serif; color:#fff; overflow:hidden; -webkit-animation:cbSlideUp 0.3s ease-out both; animation:cbSlideUp 0.3s ease-out both; }
+		.cbNumberCell { display:table-cell; vertical-align:middle; text-align:center; width:15vw; padding:1.4vh 1vw; background:-webkit-linear-gradient(top, #122857 0%, #0b1938 100%); background:linear-gradient(180deg, #122857 0%, #0b1938 100%); border-right:2px solid rgba(0,180,255,0.45); }
+		.cbLabel { font-size:1.7vh; letter-spacing:0.25vh; color:#7cc8ff; font-weight:bold; margin-bottom:0.3vh; }
+		.cbNumber { font-size:6.8vh; font-weight:bold; color:#ffc20e; line-height:1; }
+		.cbInfoCell { display:table-cell; vertical-align:middle; padding:1.4vh 2.2vw; }
+		.cbTitleRow { white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+		.cbName { display:inline-block; vertical-align:middle; max-width:44vw; font-size:3.9vh; font-weight:bold; color:#ffffff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+		.cbLive { display:inline-block; vertical-align:middle; margin-left:1.4vw; padding:0.35vh 0.9vw; border-radius:0.6vh; -webkit-border-radius:0.6vh; background:#e11d48; color:#fff; font-size:1.7vh; font-weight:bold; letter-spacing:0.08vh; }
+		.cbGroup { display:inline-block; vertical-align:middle; margin-left:0.8vw; padding:0.35vh 0.9vw; border-radius:0.6vh; -webkit-border-radius:0.6vh; background:rgba(0,180,255,0.22); border:1px solid rgba(0,180,255,0.55); color:#8ad8ff; font-size:1.7vh; font-weight:bold; }
+		.cbNow { font-size:2.5vh; color:#e5eeff; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:0.7vh; }
+		.cbNow b { color:#00c8ff; margin-right:0.6vw; }
+		.cbNext { font-size:2.1vh; color:#9eb2d4; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; margin-top:0.4vh; }
+		.cbNext b { color:#ffc20e; margin-right:0.6vw; }
+		.cbBrandCell { display:table-cell; vertical-align:middle; text-align:right; width:15vw; padding:1.2vh 1.8vw; border-left:1px solid rgba(255,255,255,0.1); }
+		.cbClock { font-size:3.2vh; font-weight:bold; color:#ffc20e; margin-bottom:0.8vh; }
+		.cbLogo { display:inline-block; max-width:11vw; max-height:6vh; padding:0.5vh 0.8vw; border-radius:0.8vh; -webkit-border-radius:0.8vh; background:rgba(255,255,255,0.95); }
+		@-webkit-keyframes cbSlideUp { from { -webkit-transform:translateY(30px); opacity:0; } to { -webkit-transform:translateY(0); opacity:1; } }
+		@keyframes cbSlideUp { from { transform:translateY(30px); opacity:0; } to { transform:translateY(0); opacity:1; } }
+
+		/* ---- Numeric channel entry OSD (top-right like cable box) ---- */
+		.page#pageTVChannels .channelNumber,
+		.page#pageMediaPlayer .channelNumber,
+		.page#pageDVBChannels .channelNumber { position:absolute; left:auto !important; right:4vw !important; top:5vh !important; min-width:13vw; padding:0.8vh 2vw; height:auto !important; line-height:1.15 !important; border-radius:1.2vh !important; -webkit-border-radius:1.2vh !important; border:2px solid #00b4ff; background:#09142c !important; background:-webkit-linear-gradient(top, #132957 0%, #081226 100%) !important; color:#ffc20e !important; font-weight:bold; box-shadow:0 0.8vh 2.5vh rgba(0,0,0,0.75); z-index:55; }
+
+		/* ---- Cable side channel guide (EPG key) ---- */
+		#cableGuide { position:fixed; top:0; left:0; right:0; bottom:0; width:100%; height:100%; z-index:60; display:none; background:rgba(3,6,14,0.45); background:-webkit-linear-gradient(left, rgba(0,0,0,0.15) 0%, rgba(5,10,24,0.88) 45%); background:linear-gradient(90deg, rgba(0,0,0,0.15) 0%, rgba(5,10,24,0.88) 45%); font-family:Ubuntu,sans-serif; color:#fff; }
+		.cgPanel { position:absolute; top:2.5vh; right:2.5vw; bottom:2.5vh; width:58vw; box-sizing:border-box; -webkit-box-sizing:border-box; padding:2.5vh 2.2vw 6vh 2.2vw; background:rgba(8,16,36,0.96); border:2px solid rgba(0,180,255,0.55); border-left:5px solid #00b4ff; border-radius:1.4vh; -webkit-border-radius:1.4vh; box-shadow:-1vh 0 4vh rgba(0,0,0,0.8); -webkit-animation:cgSlideIn 0.28s ease-out both; animation:cgSlideIn 0.28s ease-out both; }
+		.cgHeader { display:table; width:100%; margin-bottom:1.5vh; padding-bottom:1.2vh; border-bottom:1px solid rgba(0,180,255,0.3); }
+		.cgHeadLeft { display:table-cell; vertical-align:middle; }
+		.cgMiniLogo { display:inline-block; vertical-align:middle; height:4.8vh; padding:0.4vh 0.7vw; margin-right:1.2vw; border-radius:0.7vh; -webkit-border-radius:0.7vh; background:#fff; }
+		.cgTitle { display:inline-block; vertical-align:middle; font-size:3.6vh; font-weight:bold; color:#fff; }
+		.cgTitle span { color:#ffc20e; }
+		.cgHeadRight { display:table-cell; vertical-align:middle; text-align:right; }
+		.cgClock { font-size:3vh; font-weight:bold; color:#00c8ff; }
+		.cgCount { font-size:1.9vh; color:#9eb2d4; margin-top:0.2vh; }
+		.cgTabs { margin-bottom:1.4vh; white-space:nowrap; overflow:hidden; }
+		.cgTab { display:inline-block; margin-right:0.9vw; padding:0.7vh 1.4vw; border-radius:0.7vh; -webkit-border-radius:0.7vh; background:rgba(255,255,255,0.08); border:1px solid rgba(255,255,255,0.14); color:#b8c7e0; font-size:2.1vh; font-weight:bold; cursor:pointer; }
+		.cgTab.active { background:#009dff; border-color:#7cc8ff; color:#fff; }
+		.cgRow { display:table; table-layout:fixed; width:100%; box-sizing:border-box; -webkit-box-sizing:border-box; height:6.6vh; margin-bottom:0.7vh; border-radius:0.8vh; -webkit-border-radius:0.8vh; background:rgba(255,255,255,0.05); border:1px solid rgba(255,255,255,0.05); cursor:pointer; }
+		.cgRow.onAir { border-color:rgba(0,180,255,0.5); background:rgba(0,180,255,0.12); }
+		.cgRow.sel { background:-webkit-linear-gradient(left, #0077ff 0%, #00b4ff 100%); background:linear-gradient(90deg, #0077ff 0%, #00b4ff 100%); border-color:#ffc20e; color:#fff; box-shadow:0 0.4vh 1.8vh rgba(0,180,255,0.45); }
+		.cgNum { display:table-cell; vertical-align:middle; text-align:center; width:7.5vw; font-size:3vh; font-weight:bold; color:#ffc20e; border-right:1px solid rgba(255,255,255,0.1); }
+		.cgRow.sel .cgNum { color:#fff; border-right-color:rgba(255,255,255,0.3); }
+		.cgName { display:table-cell; vertical-align:middle; padding:0 1.4vw; width:24vw; font-size:2.6vh; font-weight:bold; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; }
+		.cgNow { display:table-cell; vertical-align:middle; padding-right:1.4vw; font-size:2.1vh; color:#a9b8d4; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; text-align:right; }
+		.cgRow.sel .cgNow { color:#eaf4ff; }
+		.cgLiveDot { color:#ff4d6d; font-size:1.8vh; }
+		.cgRow.sel .cgLiveDot { color:#ffc20e; }
+		.cgHint { position:absolute; left:2.2vw; right:2.2vw; bottom:1.6vh; padding-top:1vh; border-top:1px solid rgba(255,255,255,0.1); font-size:2vh; color:#9eb2d4; text-align:center; }
+		@-webkit-keyframes cgSlideIn { from { -webkit-transform:translateX(80px); opacity:0; } to { -webkit-transform:translateX(0); opacity:1; } }
+		@keyframes cgSlideIn { from { transform:translateX(80px); opacity:0; } to { transform:translateX(0); opacity:1; } }
 	</style>
 
 	<script type="text/javascript" src="./services.min.js"></script>
 </head>
 <body id="body">
 
-	<div id="loading" style="width:100%; height:100%; background-color:#000; position:absolute; top:0; left:0; z-index:2010; display:block; cursor:none">
-		<div style="position:absolute; top:50%; left:0; width:100%; text-align:center; margin-top:-150px; cursor:none">
-			<img src="./conectamax-logo.png" alt="Conecta Max" style="max-width:220px; max-height:220px; background:rgba(255,255,255,0.94); padding:14px; border-radius:18px; display:block; margin:0 auto 20px;">
-			<span style="display:block; color:#fff; font-family:Ubuntu,sans-serif; font-size:36px; width:100%; text-align:center; cursor:none">Conecta Max - Cargando...</span>
+	<div id="loading" class="splash">
+		<div class="splashInner">
+			<div class="splashGlow"></div>
+			<div class="splashLogoWrap">
+				<img src="./conectamax-logo.png" alt="Conecta Max" class="splashLogo">
+			</div>
+			<div class="splashBar"><span></span></div>
+			<div class="splashText">CONECTA MAX TV &middot; Sintonizando canales...</div>
 		</div>
 	</div>
 
@@ -432,7 +529,7 @@
 				<td class="crop tray"></td>
 			</tr>
 
-			<tr class="content" style="background-image: url(./system/img/backgrounds/bg_black_70.png);">
+			<tr class="content">
 				<td colspan="3" class="crop">
 					<table class="maxw">
 						<tr>
@@ -443,7 +540,8 @@
 							<td class="content_right">
 								<div class="content">
 									<div class="title"><div class="info_icon"></div><div class="infoTitle"></div></div>
-									<div class="prog_name URL" style="word-break: break-all;word-wrap: break-word;"></div>
+									<div class="prog_name channelMeta" id="tvChannelMeta"></div>
+									<div class="prog_name URL" style="display: none !important;"></div>
 									<div class="prog_name pvrStatus" style="word-break: break-all;word-wrap: break-word; display: none;">
 										<div class="pvrText" style="float:left;"></div>
 										<div class="pvrStatusImg done"></div>
@@ -779,6 +877,25 @@
 		</div>
 
 		<div class="cgmenu-main"></div>
+		<div id="cableBanner" class="cableBanner" style="display: none;">
+			<div class="cbNumberCell">
+				<div class="cbLabel">CANAL</div>
+				<div class="cbNumber" id="cableNumber"></div>
+			</div>
+			<div class="cbInfoCell">
+				<div class="cbTitleRow">
+					<span class="cbName" id="cableName"></span>
+					<span class="cbLive">EN VIVO</span>
+					<span class="cbGroup" id="cableGroup"></span>
+				</div>
+				<div class="cbNow" id="cableNow"></div>
+				<div class="cbNext" id="cableNext"></div>
+			</div>
+			<div class="cbBrandCell">
+				<div class="cbClock" id="cableClock"></div>
+				<img class="cbLogo" src="./conectamax-logo.png" alt="Conecta Max">
+			</div>
+		</div>
 		<div id="ts_indicator" style="display: none;"></div>
 		<div id="dualmono_indicator" style="display: none;"></div>
 		<div class="channelNumber" style="display: none;"></div>
@@ -794,6 +911,24 @@
 	</div>
 	<!-- end MediaPlayer -->
 
+<!-- Channel guide (cable-style) -->
+	<div id="cableGuide">
+		<div class="cgPanel">
+			<div class="cgHeader">
+				<div class="cgHeadLeft">
+					<img src="./conectamax-logo.png" alt="Conecta Max" class="cgMiniLogo">
+					<div class="cgTitle">Gu&iacute;a de <span>Canales</span></div>
+				</div>
+				<div class="cgHeadRight">
+					<div class="cgClock" id="cableGuideClock"></div>
+					<div class="cgCount" id="cableGuideCount"></div>
+				</div>
+			</div>
+			<div class="cgTabs" id="cableGuideTabs"></div>
+			<div id="cableGuideList"></div>
+			<div class="cgHint">OK: Ver &nbsp;&middot;&nbsp; &uarr;&darr;: Navegar &nbsp;&middot;&nbsp; &larr;&rarr;: Categor&iacute;a &nbsp;&middot;&nbsp; PG&plusmn;: P&aacute;gina &nbsp;&middot;&nbsp; EXIT: Cerrar</div>
+		</div>
+	</div>
 </body>
 
 <script type="text/javascript">

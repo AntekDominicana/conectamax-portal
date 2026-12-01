@@ -3,120 +3,120 @@
     "name": "A7 TV",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/a7tvjarabacoa/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://a7tvjarabacoa.netlify.app/IMG_1968.PNG",
-    "chno": 1
+    "chno": 1,
+    "logo": "https://a7tvjarabacoa.netlify.app/IMG_1968.PNG"
   },
   {
     "name": "Acento TV",
     "url": "https://acentotv01.streamprolive.com/hls/live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/jhiZfHf.png",
-    "chno": 2
+    "chno": 2,
+    "logo": "https://i.imgur.com/jhiZfHf.png"
   },
   {
     "name": "Adoram TV",
     "url": "https://183.giatvcdn.com/giatv/giatv-adoram/adoram/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/uU01KHz.png",
-    "chno": 3
+    "chno": 3,
+    "logo": "https://i.imgur.com/uU01KHz.png"
   },
   {
     "name": "Canal 4 RD",
     "url": "https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/3AqCAji.png",
-    "chno": 4
+    "chno": 4,
+    "logo": "https://i.imgur.com/3AqCAji.png"
   },
   {
     "name": "Telemicro HD",
     "url": "https://cdn4.wind.do/streams/telemicro/telemicro_1080.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/WhgySAk.png",
-    "chno": 5
+    "chno": 5,
+    "logo": "https://i.imgur.com/WhgySAk.png"
   },
   {
     "name": "Aguila TV",
     "url": "https://fox.hostlagarto.com:8081/aguilatv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg",
-    "chno": 6
+    "chno": 6,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3770-294x165-FFFFFF.jpg"
   },
   {
     "name": "Antena 7 HD",
     "url": "https://hls.tvabierta.net/hls/007.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/zKWFgeQ.png",
-    "chno": 7
+    "chno": 7,
+    "logo": "https://i.imgur.com/zKWFgeQ.png"
   },
   {
     "name": "Ahora TV",
     "url": "https://stream.haislin.com/ahoratv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/dyJyuXc.png",
-    "chno": 8
+    "chno": 8,
+    "logo": "https://i.imgur.com/dyJyuXc.png"
   },
   {
     "name": "Color Vision",
     "url": "https://cdn4.wind.do/streams/colorvision/colorvision_master.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/rkgWToA.jpg",
-    "chno": 9
+    "chno": 9,
+    "logo": "https://i.imgur.com/rkgWToA.jpg"
   },
   {
     "name": "Alcarrizos TV",
     "url": "https://5790d294af2dc.streamlock.net/alcarrizostv/alcarrizostv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg",
-    "chno": 10
+    "chno": 10,
+    "logo": "https://i.ibb.co/C3fdPYGs/Alcarrizo.jpg"
   },
   {
     "name": "Telesistema 11",
     "url": "https://cdn4.wind.do/streams/telesistema/telesistema_master.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/ZzeZKCu.png",
-    "chno": 11
+    "chno": 11,
+    "logo": "https://i.imgur.com/ZzeZKCu.png"
   },
   {
     "name": "Alegre TV RD",
     "url": "https://streamunoapp.com:3149/live/alegretvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/O6USO8r.png",
-    "chno": 12
+    "chno": 12,
+    "logo": "https://i.imgur.com/O6USO8r.png"
   },
   {
     "name": "Altanto TV",
     "url": "https://stream.haislin.com/ls_j3BOKxBbUJ/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/KWvVLhc.png",
-    "chno": 13
+    "chno": 13,
+    "logo": "https://i.imgur.com/KWvVLhc.png"
   },
   {
     "name": "Antena 21 HD",
     "url": "https://hls.tvabierta.net/hls/021.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/QE0XWLh.png",
-    "chno": 14
+    "chno": 14,
+    "logo": "https://i.imgur.com/QE0XWLh.png"
   },
   {
     "name": "Bajo Techo TV",
     "url": "https://fox.hostlagarto.com:8081/bajotechotv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/I2wRq88.png",
-    "chno": 15
+    "chno": 15,
+    "logo": "https://i.imgur.com/I2wRq88.png"
   },
   {
     "name": "Bani Vision",
     "url": "https://videostream.shockmedia.com.ar/hls/banivision/banivision.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png",
-    "chno": 16
+    "chno": 16,
+    "logo": "https://www.banivision.com/wp-content/uploads/2023/04/Bani-Vision-Favicon.png"
   },
   {
     "name": "Canal 17 RTVD",
     "url": "https://cdn.protvradiostream.com/rtvd17/ngrp:rtvd17_all/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png",
-    "chno": 17
+    "chno": 17,
+    "logo": "https://i.ibb.co/2YvKhjW4/Quisqueya-17-AZUL.png"
   },
   {
     "name": "Bebeto TV",
@@ -125,697 +125,718 @@
     "chno": 19
   },
   {
+    "name": "TRN Internacional",
+    "url": "https://angelistic.live:3790/hybrid/play.m3u8",
+    "group": "Internacional",
+    "hideUrl": true,
+    "chno": 20
+  },
+  {
+    "name": "Fuxion",
+    "url": "https://angelistic.live:3090/hybrid/play.m3u8",
+    "group": "República Dominicana",
+    "hideUrl": true,
+    "chno": 21
+  },
+  {
+    "name": "Teleradionorte",
+    "url": "https://angelistic.live:3785/hybrid/play.m3u8",
+    "group": "República Dominicana",
+    "hideUrl": true,
+    "chno": 22
+  },
+  {
     "name": "Bellavision",
     "url": "https://fox.hostlagarto.com:8081/bellavision8hd/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/XqQ3kCs.png",
-    "chno": 24
+    "chno": 24,
+    "logo": "https://i.imgur.com/XqQ3kCs.png"
   },
   {
     "name": "Boca Chica TV",
     "url": "https://fox.hostlagarto.com:8081/bocachicatv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/npiRBPC.png",
-    "chno": 25
+    "chno": 25,
+    "logo": "https://i.imgur.com/npiRBPC.png"
   },
   {
     "name": "Bonao TV",
     "url": "https://tele-stream.telecasa.net/live/st2/bonaotv-hd/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/en1vCZB.png",
-    "chno": 26
+    "chno": 26,
+    "logo": "https://i.imgur.com/en1vCZB.png"
   },
   {
     "name": "Bonches Latinos TV",
     "url": "https://5790d294af2dc.streamlock.net/latinostv/latinostv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/Kp8x0NS.png",
-    "chno": 27
+    "chno": 27,
+    "logo": "https://i.imgur.com/Kp8x0NS.png"
   },
   {
     "name": "Boreal",
     "url": "https://edge.essastream.com/borealtelevision/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/KSquHTG.png",
-    "chno": 28
+    "chno": 28,
+    "logo": "https://i.imgur.com/KSquHTG.png"
   },
   {
     "name": "Teleuniverso",
     "url": "https://hls.tvabierta.net/hls/029.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/gQev8ST.png",
-    "chno": 29
+    "chno": 29,
+    "logo": "https://i.imgur.com/gQev8ST.png"
   },
   {
     "name": "Camu TV",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/camutv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/3d8cLm9.jpg",
-    "chno": 30
+    "chno": 30,
+    "logo": "https://i.imgur.com/3d8cLm9.jpg"
   },
   {
     "name": "Cana TV Digital",
     "url": "https://cdnfox.hostlagarto.com/canatvdigital/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/k8jxt12.png",
-    "chno": 31
+    "chno": 31,
+    "logo": "https://i.imgur.com/k8jxt12.png"
   },
   {
     "name": "Canal Catorce",
     "url": "https://stream.haislin.com/14tv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/iKLGBbA.png",
-    "chno": 32
+    "chno": 32,
+    "logo": "https://i.imgur.com/iKLGBbA.png"
   },
   {
     "name": "Canal del Sol",
     "url": "https://stream.canaldelsol.com/sol26/live_1080.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/gK0M1jB.png",
-    "chno": 33
+    "chno": 33,
+    "logo": "https://i.imgur.com/gK0M1jB.png"
   },
   {
     "name": "Canal DTV",
     "url": "https://s.emisoras.tv:8081/dtv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/JO5yuNC.png",
-    "chno": 34
+    "chno": 34,
+    "logo": "https://i.imgur.com/JO5yuNC.png"
   },
   {
     "name": "Canal Multivision",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/canalmulti24/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/puOrL7B.jpg",
-    "chno": 35
+    "chno": 35,
+    "logo": "https://i.imgur.com/puOrL7B.jpg"
   },
   {
     "name": "Canalda 26 HD",
     "url": "https://canalda.rgradio.net:3084/live/canaldalive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png",
-    "chno": 36
+    "chno": 36,
+    "logo": "https://canaldahd.com/wp-content/uploads/2023/03/cropped-canaldahdlogo-1.png"
   },
   {
     "name": "CDN HD",
     "url": "https://cdn4.wind.do/streams/cdn37/cdn37_master.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/eQyjIgf.png",
-    "chno": 37
+    "chno": 37,
+    "logo": "https://i.imgur.com/eQyjIgf.png"
   },
   {
     "name": "Cananga TV",
     "url": "https://cdn.streamingcpanel.com:3545/live/canangatlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/isXlMAh.png",
-    "chno": 38
+    "chno": 38,
+    "logo": "https://i.imgur.com/isXlMAh.png"
   },
   {
     "name": "Coral 39",
     "url": "https://hls.tvabierta.net/hls/039.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/k6cv9A9.png",
-    "chno": 39
+    "chno": 39,
+    "logo": "https://i.imgur.com/k6cv9A9.png"
   },
   {
     "name": "Caoba TV Radio",
     "url": "https://host.streamingnation.live:3940/live/caobatvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg",
-    "chno": 40
+    "chno": 40,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3906-294x165-FFFFFF.jpg"
   },
   {
     "name": "Cascara TV",
     "url": "https://ss2.tvrdomi.com:1936/cascaratv/cascaratv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/DEUR7mB.png",
-    "chno": 41
+    "chno": 41,
+    "logo": "https://i.imgur.com/DEUR7mB.png"
   },
   {
     "name": "CDN Deportes",
     "url": "https://hls.tvabierta.net/hls/036.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/yU5LqTL.png",
-    "chno": 42
+    "chno": 42,
+    "logo": "https://i.imgur.com/yU5LqTL.png"
   },
   {
     "name": "Cenovision HD",
     "url": "https://5790d294af2dc.streamlock.net/cenovision/cenovision/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/ShPaOvn.jpg",
-    "chno": 43
+    "chno": 43,
+    "logo": "https://imgur.com/ShPaOvn.jpg"
   },
   {
     "name": "Cibaena TV",
     "url": "https://streamunoapp.com:3958/live/cibaenatvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/iHjdckl.png",
-    "chno": 44
+    "chno": 44,
+    "logo": "https://i.imgur.com/iHjdckl.png"
   },
   {
     "name": "Cielo TV",
     "url": "https://streaming.servervideo.net:1936/cielotv/cielotv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/2PNw6BA.png",
-    "chno": 45
+    "chno": 45,
+    "logo": "https://i.imgur.com/2PNw6BA.png"
   },
   {
     "name": "Cinevision Canal 19",
     "url": "https://5790d294af2dc.streamlock.net/tvhdlive/tvhdlive/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/mJN2XNm.png",
-    "chno": 46
+    "chno": 46,
+    "logo": "https://i.imgur.com/mJN2XNm.png"
   },
   {
     "name": "Ame 47",
     "url": "https://ss2.tvrdomi.com:1936/ame47/ame47/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/MUEbjeP.png",
-    "chno": 47
+    "chno": 47,
+    "logo": "https://i.imgur.com/MUEbjeP.png"
   },
   {
     "name": "Citrico TV",
     "url": "https://edge.essastream.com/citricotv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg",
-    "chno": 48
+    "chno": 48,
+    "logo": "https://enhd.ar/wp-content/uploads/2022/01/0e4a83fc-ba5b-4f26-a333-31f8bd544bcb-300x260.jpeg"
   },
   {
     "name": "Claro Television Dominicana",
     "url": "https://streamunoapp.com:3960/live/claroteledomlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/fJD7OxB.png",
-    "chno": 49
+    "chno": 49,
+    "logo": "https://i.imgur.com/fJD7OxB.png"
   },
   {
     "name": "Claro Vision TV",
     "url": "https://streamunoapp.com:3057/live/clarovisiontvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/MpTgJMJ.png",
-    "chno": 50
+    "chno": 50,
+    "logo": "https://i.imgur.com/MpTgJMJ.png"
   },
   {
     "name": "CNT Mas TV",
     "url": "https://edge.essastream.com/cntmas/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg",
-    "chno": 51
+    "chno": 51,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/ctnmas.jpg"
   },
   {
     "name": "COCO TV",
     "url": "https://edge.essastream.com/canalcocotv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/CnAc7jU.png",
-    "chno": 52
+    "chno": 52,
+    "logo": "https://i.imgur.com/CnAc7jU.png"
   },
   {
     "name": "Codigo TV",
     "url": "https://edge.essastream.com/codigotv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/DbjywI3.png",
-    "chno": 53
+    "chno": 53,
+    "logo": "https://imgur.com/DbjywI3.png"
   },
   {
     "name": "Colimdo TV",
     "url": "https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/ZeUgLCa.png",
-    "chno": 54
+    "chno": 54,
+    "logo": "https://i.imgur.com/ZeUgLCa.png"
   },
   {
     "name": "Colome TV",
     "url": "https://ss2.tvrdomi.com:1936/colometv/colometv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://colometv.com/assets/images/logo.png",
-    "chno": 55
+    "chno": 55,
+    "logo": "https://colometv.com/assets/images/logo.png"
   },
   {
     "name": "ConstanzaTV",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/ctv8hd/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/4uV90gw.png",
-    "chno": 56
+    "chno": 56,
+    "logo": "https://i.imgur.com/4uV90gw.png"
   },
   {
     "name": "Cotubanama TV",
     "url": "https://host.streamingnation.live/p/3588/hybrid/play.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/D6gAezp.png",
-    "chno": 57
+    "chno": 57,
+    "logo": "https://i.imgur.com/D6gAezp.png"
   },
   {
     "name": "CromTV",
     "url": "https://fox.hostlagarto.com:8081/cromtv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/jk1lkOV.png",
-    "chno": 58
+    "chno": 58,
+    "logo": "https://i.imgur.com/jk1lkOV.png"
   },
   {
     "name": "CTT Canal 49",
     "url": "https://cdnfox.hostlagarto.com/cct49/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/jsi4qVb.jpg",
-    "chno": 59
+    "chno": 59,
+    "logo": "https://i.imgur.com/jsi4qVb.jpg"
   },
   {
     "name": "CV Vision TV",
     "url": "https://eu1.servers10.com:8081/8128/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/ccviison-1.png",
-    "chno": 60
+    "chno": 60,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/ccviison-1.png"
   },
   {
     "name": "De Ultimo Minuto TV",
     "url": "https://soportedvb.click:3620/live/deultimominutomedialive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/6ML2z17.png",
-    "chno": 61
+    "chno": 61,
+    "logo": "https://i.imgur.com/6ML2z17.png"
   },
   {
     "name": "Del Pueblo TV",
     "url": "https://vdopanel.jlahozconsulting.com:3869/hybrid/play.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/Pw7ZUT1.jpg",
-    "chno": 62
+    "chno": 62,
+    "logo": "https://imgur.com/Pw7ZUT1.jpg"
   },
   {
     "name": "Delta TV Canal 50",
     "url": "https://fox.hostlagarto.com:8081/deltatv50/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/Z1K1tyl.jpg",
-    "chno": 63
+    "chno": 63,
+    "logo": "https://imgur.com/Z1K1tyl.jpg"
   },
   {
     "name": "Digital Vision 63",
     "url": "https://ss2.tvrdomi.com:1936/digitalvision/digitalvision/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/FQkLIMR.png",
-    "chno": 64
+    "chno": 64,
+    "logo": "https://i.imgur.com/FQkLIMR.png"
   },
   {
     "name": "Ecovision",
     "url": "https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/Y4ahiYu.png",
-    "chno": 65
+    "chno": 65,
+    "logo": "https://imgur.com/Y4ahiYu.png"
   },
   {
     "name": "El Nuevo Diario TV",
     "url": "https://nuevodiario01.streamprolive.com/hls/live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/yjuTl6N.png",
-    "chno": 66
+    "chno": 66,
+    "logo": "https://i.imgur.com/yjuTl6N.png"
   },
   {
     "name": "El Pituco TV",
     "url": "https://imagenuniversaltv.net:3439/live/elpitucolive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://elpituco.com/wp-content/uploads/2021/04/ElPituco.png",
-    "chno": 67
+    "chno": 67,
+    "logo": "https://elpituco.com/wp-content/uploads/2021/04/ElPituco.png"
   },
   {
     "name": "El Puerto TV",
     "url": "https://5bf8041cb3fed.streamlock.net/PuertoTV/PuertoTV/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/FnshExB.jpg",
-    "chno": 68
+    "chno": 68,
+    "logo": "https://i.imgur.com/FnshExB.jpg"
   },
   {
     "name": "El Seis 6",
     "url": "https://stream.elseis.do/canal6/live_1080.m3u8",
     "group": "República Dominicana",
-    "logo": "https://elseis.do/wp-content/uploads/2025/02/logo-el-seis-horizontal.png",
-    "chno": 69
+    "chno": 69,
+    "logo": "https://elseis.do/wp-content/uploads/2025/02/logo-el-seis-horizontal.png"
   },
   {
     "name": "Elias Pina TV",
     "url": "https://cloud2.streaminglivehd.com:1936/8078/8078/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/VqxSsZD.png",
-    "chno": 70
+    "chno": 70,
+    "logo": "https://i.imgur.com/VqxSsZD.png"
   },
   {
     "name": "Enntivision",
     "url": "https://edge.essastream.com/enntivision/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/nePOFZW.png",
-    "chno": 71
+    "chno": 71,
+    "logo": "https://i.imgur.com/nePOFZW.png"
   },
   {
     "name": "entelevision",
     "url": "https://stream.haislin.com/entelevision/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/gVtLpMD.png",
-    "chno": 72
+    "chno": 72,
+    "logo": "https://i.imgur.com/gVtLpMD.png"
   },
   {
     "name": "Enterate RD",
     "url": "https://5790d294af2dc.streamlock.net/enteraterd/enteraterd/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg",
-    "chno": 73
+    "chno": 73,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3508-294x165-FFFFFF.jpg"
   },
   {
     "name": "Entuno TV",
     "url": "https://soportedvb.click:3442/live/entunotvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/U9OsybQ.jpg",
-    "chno": 74
+    "chno": 74,
+    "logo": "https://imgur.com/U9OsybQ.jpg"
   },
   {
     "name": "Extra 86 TV",
     "url": "https://video-eu1.streamerr.co/hls/sb77f834a54/live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg",
-    "chno": 75
+    "chno": 75,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3780-294x165-FFFFFF.jpg"
   },
   {
     "name": "Farovision",
     "url": "https://5790d294af2dc.streamlock.net/femeninatv/femeninatv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/YtdOXWb.png",
-    "chno": 76
+    "chno": 76,
+    "logo": "https://i.imgur.com/YtdOXWb.png"
   },
   {
     "name": "FRATA TV",
     "url": "https://vdopanel.jlahozconsulting.com:3706/hybrid/play.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/VxeTREd.png",
-    "chno": 77
+    "chno": 77,
+    "logo": "https://i.imgur.com/VxeTREd.png"
   },
   {
     "name": "Fuego TV",
     "url": "https://streamunoapp.com:3553/live/cromtvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/T9vWjeB.png",
-    "chno": 78
+    "chno": 78,
+    "logo": "https://i.imgur.com/T9vWjeB.png"
   },
   {
     "name": "GalaxiATeVe",
     "url": "https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8",
     "group": "República Dominicana",
-    "logo": "https://grupomediosdelnorte.com/iptv/galaxia.png",
-    "chno": 79
+    "chno": 79,
+    "logo": "https://grupomediosdelnorte.com/iptv/galaxia.png"
   },
   {
     "name": "GH Television",
     "url": "https://fox.hostlagarto.com:8081/ghtelevision/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/xhkiiO3.png",
-    "chno": 80
+    "chno": 80,
+    "logo": "https://i.imgur.com/xhkiiO3.png"
   },
   {
     "name": "Gi Television",
     "url": "https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/br9TNG8.png",
-    "chno": 81
+    "chno": 81,
+    "logo": "https://i.imgur.com/br9TNG8.png"
   },
   {
     "name": "Global TV",
     "url": "https://vtm1.msinteractiva.com/globaltv/globaltv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/1rQaROm.png",
-    "chno": 82
+    "chno": 82,
+    "logo": "https://i.imgur.com/1rQaROm.png"
   },
   {
     "name": "Guaymate TV",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/guaymatetv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/PBgQi9a.png",
-    "chno": 83
+    "chno": 83,
+    "logo": "https://i.imgur.com/PBgQi9a.png"
   },
   {
     "name": "Haina Vision",
     "url": "https://cdn.streamingcpanel.com:3447/live/hainavisionlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/eoodUNJ.png",
-    "chno": 84
+    "chno": 84,
+    "logo": "https://i.imgur.com/eoodUNJ.png"
   },
   {
     "name": "Hato Del Yaque TV",
     "url": "https://streamunoapp.com:3739/live/hatodelyaquetvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4075-294x165-FFFFFF.jpg",
-    "chno": 85
+    "chno": 85,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4075-294x165-FFFFFF.jpg"
   },
   {
     "name": "Hermanas Mirabal TV",
     "url": "https://fox.hostlagarto.com:8081/hmtv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/cbKgcGh.png",
-    "chno": 86
+    "chno": 86,
+    "logo": "https://i.imgur.com/cbKgcGh.png"
   },
   {
     "name": "HTV Live",
     "url": "https://stream1.28tv.online/HTVLiveCanal52/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/0WBsAin.png",
-    "chno": 87
+    "chno": 87,
+    "logo": "https://i.imgur.com/0WBsAin.png"
   },
   {
     "name": "Imagen Universal TV",
     "url": "https://imagenuniversaltv.net:3771/live/iutvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/DP6HmDV.png",
-    "chno": 88
+    "chno": 88,
+    "logo": "https://i.imgur.com/DP6HmDV.png"
   },
   {
     "name": "Informe TV",
     "url": "https://edge.essastream.com/informetv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/TmJaXrO.jpg",
-    "chno": 89
+    "chno": 89,
+    "logo": "https://imgur.com/TmJaXrO.jpg"
   },
   {
     "name": "JARABACOA TV",
     "url": "https://streaming.jarabacoatv.com/Jarabacoa_tv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/m9WCrlw.jpg",
-    "chno": 90
+    "chno": 90,
+    "logo": "https://imgur.com/m9WCrlw.jpg"
   },
   {
     "name": "JPD TV",
     "url": "https://imagenuniversaltv.net:3026/live/juanpabloduartetvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png",
-    "chno": 91
+    "chno": 91,
+    "logo": "https://i0.wp.com/juanpabloduartetv.com/wp-content/uploads/2024/08/logo-JPDTV-100-x-100.png"
   },
   {
     "name": "Junior Technologia TV",
     "url": "https://streamunoapp.com:3616/live/juniorrodrigueztvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg",
-    "chno": 92
+    "chno": 92,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3812-294x165-FFFFFF.jpg"
   },
   {
     "name": "La Descarga TV",
     "url": "https://video.udwn.net:19360/ladescargatv/ladescargatv.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/kq1CrDE.png",
-    "chno": 93
+    "chno": 93,
+    "logo": "https://imgur.com/kq1CrDE.png"
   },
   {
     "name": "La Hora TV",
     "url": "https://edge.enhdtv.com/8206/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://lahoratv.org/imagen/lahora.jpeg",
-    "chno": 94
+    "chno": 94,
+    "logo": "https://lahoratv.org/imagen/lahora.jpeg"
   },
   {
     "name": "La Ruta TV",
     "url": "https://streamunoapp.com:3983/live/larutatvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2896-294x165-FFFFFF.jpg",
-    "chno": 95
+    "chno": 95,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2896-294x165-FFFFFF.jpg"
   },
   {
     "name": "La Voz de Jesus HD",
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208429/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://gia.tv/streams/pstream/208429.png",
-    "chno": 96
+    "chno": 96,
+    "logo": "https://gia.tv/streams/pstream/208429.png"
   },
   {
     "name": "La Voz de Maria",
     "url": "https://live.lavozdemaria.com:3436/live/lavozdemarialive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/Zv8CxZX.png",
-    "chno": 97
+    "chno": 97,
+    "logo": "https://i.imgur.com/Zv8CxZX.png"
   },
   {
     "name": "Laguna TV",
     "url": "https://cnn.hostlagarto.com/lagutv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg",
-    "chno": 98
+    "chno": 98,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/lagunatv.jpg"
   },
   {
     "name": "Larivision TV",
     "url": "https://live.larivision.net/livelan/live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.larivision.com/web/wp-content/uploads/2025/07/logow.png",
-    "chno": 99
+    "chno": 99,
+    "logo": "https://www.larivision.com/web/wp-content/uploads/2025/07/logow.png"
   },
   {
     "name": "Latina TV Internacional",
     "url": "https://5790d294af2dc.streamlock.net/latinatv/latinatv/chunklist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/UAfyeYT.png",
-    "chno": 100
+    "chno": 100,
+    "logo": "https://i.imgur.com/UAfyeYT.png"
   },
   {
     "name": "Lena TV",
     "url": "https://5790d294af2dc.streamlock.net/lenaratv/lenaratv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3232-294x165-FFFFFF.jpg",
-    "chno": 101
+    "chno": 101,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3232-294x165-FFFFFF.jpg"
   },
   {
     "name": "Linieros TV",
     "url": "https://soportedvb.click:3017/live/linierostvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/bLutjkf.png",
-    "chno": 102
+    "chno": 102,
+    "logo": "https://i.imgur.com/bLutjkf.png"
   },
   {
     "name": "Maimon TV Canal 3",
     "url": "https://tele-stream.telecasa.net/live/st3/maimontv-hd/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/twldaaC.png",
-    "chno": 103
+    "chno": 103,
+    "logo": "https://i.imgur.com/twldaaC.png"
   },
   {
     "name": "Makao TV",
     "url": "https://live.obslivestream.com/makaomux/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/asD5y7i.png",
-    "chno": 104
+    "chno": 104,
+    "logo": "https://i.imgur.com/asD5y7i.png"
   },
   {
     "name": "Makina TV",
     "url": "https://vdopanel.jlahozconsulting.com:3303/live/makinalive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg",
-    "chno": 105
+    "chno": 105,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2951-294x165-FFFFFF.jpg"
   },
   {
     "name": "Manaclar Television",
     "url": "https://5790d294af2dc.streamlock.net/manaclar/manaclar/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg",
-    "chno": 106
+    "chno": 106,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3445-294x165-FFFFFF.jpg"
   },
   {
     "name": "Maniel TV",
     "url": "https://5790d294af2dc.streamlock.net/manieltv/manieltv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4060-294x165-FFFFFF.jpg",
-    "chno": 107
+    "chno": 107,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4060-294x165-FFFFFF.jpg"
   },
   {
     "name": "Marka TV",
     "url": "https://5790d294af2dc.streamlock.net/markatv/markatv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg",
-    "chno": 108
+    "chno": 108,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3355-294x165-FFFFFF.jpg"
   },
   {
     "name": "Marla Vision",
     "url": "https://soportedvb.click:3877/live/merlavisionlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg",
-    "chno": 109
+    "chno": 109,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3738-294x165-FFFFFF.jpg"
   },
   {
     "name": "Mega Cine TV",
     "url": "https://cnn.hostlagarto.com/megacinetv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg",
-    "chno": 110
+    "chno": 110,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2893-294x165-FFFFFF.jpg"
   },
   {
     "name": "MI Turno TV",
     "url": "https://video.udwn.net:19360/miturnotv/miturnotv.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/uODDaEY.png",
-    "chno": 111
+    "chno": 111,
+    "logo": "https://imgur.com/uODDaEY.png"
   },
   {
     "name": "Miavision TV",
     "url": "https://edge.essastream.com/miavisiontv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/Bbcrjvs.png",
-    "chno": 112
+    "chno": 112,
+    "logo": "https://imgur.com/Bbcrjvs.png"
   },
   {
     "name": "Microvision 10",
     "url": "https://streaming.telecablecentral.com.do/live/MicroHD/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/wMl1fNZ.png",
-    "chno": 113
+    "chno": 113,
+    "logo": "https://i.imgur.com/wMl1fNZ.png"
   },
   {
     "name": "Mision ELTV",
     "url": "https://rd.tvabierta.net/live/misioneltv.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/hwC1stN.png",
-    "chno": 114
+    "chno": 114,
+    "logo": "https://i.imgur.com/hwC1stN.png"
   },
   {
     "name": "Montecristi Digital 8",
     "url": "https://soportedvb.click:3400/live/montecristitvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/ExoOHQI.jpeg",
-    "chno": 115
+    "chno": 115,
+    "logo": "https://imgur.com/ExoOHQI.jpeg"
   },
   {
     "name": "Montones TV",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/montonestv1/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png",
-    "chno": 116
+    "chno": 116,
+    "logo": "https://montonestv.com/wp-content/uploads/2025/11/montones-logo.png"
   },
   {
     "name": "MorroTV",
     "url": "https://fox.hostlagarto.com:8081/morrotv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3759-294x165-FFFFFF.jpg",
-    "chno": 117
+    "chno": 117,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3759-294x165-FFFFFF.jpg"
   },
   {
     "name": "Musavision",
     "url": "https://cnn.hostlagarto.com/musavisiontv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/wMse6cT.png",
-    "chno": 118
+    "chno": 118,
+    "logo": "https://i.imgur.com/wMse6cT.png"
   },
   {
     "name": "Naranja TV",
     "url": "https://cdn.streamingcpanel.com:3526/live/teleraiceslive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/g7iFN3s.png",
-    "chno": 119
+    "chno": 119,
+    "logo": "https://i.imgur.com/g7iFN3s.png"
   },
   {
     "name": "Navarrete Television",
     "url": "https://cnn.hostlagarto.com/ntvnavarrete/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/navarrete.png",
-    "chno": 120
+    "chno": 120,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/navarrete.png"
   },
   {
     "name": "Nexxo TV",
     "url": "https://5790d294af2dc.streamlock.net/Nexxo/Nexxo/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/2OpCxa6.png",
-    "chno": 121
+    "chno": 121,
+    "logo": "https://i.imgur.com/2OpCxa6.png"
   },
   {
     "name": "Nitida TV",
     "url": "https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/z9JkxcM.png",
-    "chno": 122
+    "chno": 122,
+    "logo": "https://i.imgur.com/z9JkxcM.png"
   },
   {
     "name": "Noticias 16",
@@ -827,456 +848,456 @@
     "name": "Notisur TV",
     "url": "https://ss2.tvrdomi.com:1936/notisur/notisur/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://rdomint.com/images/station/300.jpg",
-    "chno": 124
+    "chno": 124,
+    "logo": "https://rdomint.com/images/station/300.jpg"
   },
   {
     "name": "OEPM TV",
     "url": "https://cnn.hostlagarto.com/oepmtelevision/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/QghtwMB.jpeg",
-    "chno": 125
+    "chno": 125,
+    "logo": "https://i.imgur.com/QghtwMB.jpeg"
   },
   {
     "name": "Onda TV",
     "url": "https://cnn.hostlagarto.com/ondatv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/RUIyD9a.png",
-    "chno": 126
+    "chno": 126,
+    "logo": "https://i.imgur.com/RUIyD9a.png"
   },
   {
     "name": "ORBIT TV",
     "url": "https://edge.essastream.com/orbittv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/lizQs3n.png",
-    "chno": 127
+    "chno": 127,
+    "logo": "https://i.imgur.com/lizQs3n.png"
   },
   {
     "name": "Palmar TV",
     "url": "https://streamunoapp.com:3255/live/palmartvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg",
-    "chno": 128
+    "chno": 128,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3328-294x165-FFFFFF.jpg"
   },
   {
     "name": "Peravia Vision",
     "url": "https://ss2.tvrdomi.com:1936/peraviavision/peraviavision/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/k1Wj5ka.png",
-    "chno": 129
+    "chno": 129,
+    "logo": "https://i.imgur.com/k1Wj5ka.png"
   },
   {
     "name": "Portal Digital TV",
     "url": "https://edge.essastream.com/portaldigital/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg",
-    "chno": 130
+    "chno": 130,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3664-294x165-FFFFFF.jpg"
   },
   {
     "name": "Pronems TV",
     "url": "https://fox.hostlagarto.com:8081/pronemstv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/a9ORO1G.png",
-    "chno": 131
+    "chno": 131,
+    "logo": "https://i.imgur.com/a9ORO1G.png"
   },
   {
     "name": "Punta Cana TV",
     "url": "https://fox.hostlagarto.com:8081/puntacanatv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/KF7fLTx.png",
-    "chno": 132
+    "chno": 132,
+    "logo": "https://i.imgur.com/KF7fLTx.png"
   },
   {
     "name": "Punto TV",
     "url": "https://fox.hostlagarto.com:8081/puntotv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/vfvN6ox.png",
-    "chno": 133
+    "chno": 133,
+    "logo": "https://imgur.com/vfvN6ox.png"
   },
   {
     "name": "Punto TV Digital 40",
     "url": "https://ss2.tvrdomi.com:1936/puntotvdigital/puntotvdigital/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png",
-    "chno": 134
+    "chno": 134,
+    "logo": "https://puntotvdigital.net/wp-content/uploads/2024/02/logo.png"
   },
   {
     "name": "R Television",
     "url": "https://vdopanel.jlahozconsulting.com/p/3142/hybrid/play.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg",
-    "chno": 135
+    "chno": 135,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3039-294x165-FFFFFF.jpg"
   },
   {
     "name": "R&E TV",
     "url": "https://cloud2.streaminglivehd.com:1936/8072/8072/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/HpKQYp3.png",
-    "chno": 136
+    "chno": 136,
+    "logo": "https://i.imgur.com/HpKQYp3.png"
   },
   {
     "name": "RDN",
     "url": "https://edge.essastream.com/rdntv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/x02CGSW.png",
-    "chno": 137
+    "chno": 137,
+    "logo": "https://i.imgur.com/x02CGSW.png"
   },
   {
     "name": "Ready TV Canal 6",
     "url": "https://streaming.telecablecentral.com.do/ReadyTV/ReadyHD/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/ZONPQhR.png",
-    "chno": 138
+    "chno": 138,
+    "logo": "https://i.imgur.com/ZONPQhR.png"
   },
   {
     "name": "Reportero TV",
     "url": "https://streamrd.cloud:5443/LiveApp/streams/J3E3REmLNBzirS9A10575071547538.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/Reportero-100x75-1.png",
-    "chno": 139
+    "chno": 139,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/Reportero-100x75-1.png"
   },
   {
     "name": "Retro vision TV",
     "url": "https://5790d294af2dc.streamlock.net/retrovision/retrovision/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png",
-    "chno": 140
+    "chno": 140,
+    "logo": "https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png"
   },
   {
     "name": "RNN",
     "url": "https://2-fss-2.streamhoster.com/pl_138/206532-6829902-1/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/12Z9qPw.png",
-    "chno": 141
+    "chno": 141,
+    "logo": "https://i.imgur.com/12Z9qPw.png"
   },
   {
     "name": "Romana TV Canal 42",
     "url": "https://videoserver.tmcreativos.com:19360/cvmhbyrcat/cvmhbyrcat.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/EXnsmhx.png",
-    "chno": 142
+    "chno": 142,
+    "logo": "https://i.imgur.com/EXnsmhx.png"
   },
   {
     "name": "San Isidro TV",
     "url": "https://5790d294af2dc.streamlock.net/expresooriental/expresooriental/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/pwmJrsm.jpg",
-    "chno": 143
+    "chno": 143,
+    "logo": "https://i.imgur.com/pwmJrsm.jpg"
   },
   {
     "name": "Santa Cruz TV",
     "url": "https://host.streamingnation.live/p/3345/hybrid/play.m3u8",
     "group": "República Dominicana",
-    "logo": "https://santacruztv8.com/assets/images/logo.png",
-    "chno": 144
+    "chno": 144,
+    "logo": "https://santacruztv8.com/assets/images/logo.png"
   },
   {
     "name": "Santiago TV",
     "url": "https://edge.essastream.com/telemilenio/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/10SUxGZ.png",
-    "chno": 145
+    "chno": 145,
+    "logo": "https://i.imgur.com/10SUxGZ.png"
   },
   {
     "name": "Senal Digital TV",
     "url": "https://soportedvb.click:3494/live/senaldigitaltvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/KGqUu1X.jpg",
-    "chno": 146
+    "chno": 146,
+    "logo": "https://imgur.com/KGqUu1X.jpg"
   },
   {
     "name": "Senales TV",
     "url": "https://live.dionelysterrero.com/senalestv/stream.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/7Zr79F2.png",
-    "chno": 147
+    "chno": 147,
+    "logo": "https://i.imgur.com/7Zr79F2.png"
   },
   {
     "name": "Siembra TV",
     "url": "https://streamunoapp.com:3809/live/siembratvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg",
-    "chno": 148
+    "chno": 148,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3226-294x165-FFFFFF.jpg"
   },
   {
     "name": "Super7FM",
     "url": "https://stream.haislin.com/super7fm/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/TJEqwZo.png",
-    "chno": 149
+    "chno": 149,
+    "logo": "https://i.imgur.com/TJEqwZo.png"
   },
   {
     "name": "Super Canal",
     "url": "https://cnn.hostlagarto.com/supercanalhd/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/AZBamNi.png",
-    "chno": 150
+    "chno": 150,
+    "logo": "https://i.imgur.com/AZBamNi.png"
   },
   {
     "name": "Super Digital TV",
     "url": "https://cdn.streamrd.cloud/live/ch_kb5qe1zr.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg",
-    "chno": 151
+    "chno": 151,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3431-294x165-FFFFFF.jpg"
   },
   {
     "name": "Super TV 55",
     "url": "https://ss2.tvrdomi.com:1936/supertv55/supertv55/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg",
-    "chno": 152
+    "chno": 152,
+    "logo": "https://3.bp.blogspot.com/-WO2ZKryfWoU/Wr1pO5clk_I/AAAAAAAAdJk/QYRg8_bp4OgmIWI55Y4m6i5o8RiWfCHWwCLcBGAs/s200/SuperTV55.jpg"
   },
   {
     "name": "Sur TV",
     "url": "https://ss2.tvrdomi.com:1936/eradiofonicas/eradiofonicas/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/oAyvK0N.jpeg",
-    "chno": 153
+    "chno": 153,
+    "logo": "https://i.imgur.com/oAyvK0N.jpeg"
   },
   {
     "name": "Taino Live TV",
     "url": "https://tainolivetv.com/hls/taino2026.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4090-294x165-FFFFFF.jpg",
-    "chno": 154
+    "chno": 154,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4090-294x165-FFFFFF.jpg"
   },
   {
     "name": "TDN Medios",
     "url": "https://castv10.plugstreaming.com:19360/tdntv/tdntv.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/C8dSJM7.png",
-    "chno": 155
+    "chno": 155,
+    "logo": "https://i.imgur.com/C8dSJM7.png"
   },
   {
     "name": "Tele Antillas",
     "url": "https://hls.tvabierta.net/hls/010.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/G1pJZkC.png",
-    "chno": 156
+    "chno": 156,
+    "logo": "https://i.imgur.com/G1pJZkC.png"
   },
   {
     "name": "Tele Azul",
     "url": "https://cdn.streamingcpanel.com:3327/live/teleazullive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/MR127FE.jpeg",
-    "chno": 157
+    "chno": 157,
+    "logo": "https://i.imgur.com/MR127FE.jpeg"
   },
   {
     "name": "Tele Dajabon TV",
     "url": "https://5790d294af2dc.streamlock.net/dajabon/dajabon/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3822-294x165-FFFFFF.jpg",
-    "chno": 158
+    "chno": 158,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3822-294x165-FFFFFF.jpg"
   },
   {
     "name": "Tele Dominicana TV",
     "url": "https://vdopanel.jlahozconsulting.com/p/3417/hybrid/play.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/teledominicana.png",
-    "chno": 159
+    "chno": 159,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/teledominicana.png"
   },
   {
     "name": "Tele Ola 44",
     "url": "https://teleola.ddns.net/hls/stream.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/tele-ola.jpeg",
-    "chno": 160
+    "chno": 160,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/tele-ola.jpeg"
   },
   {
     "name": "Tele Poder TV",
     "url": "https://cdn.telepoder.online:3229/dash/stream.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png",
-    "chno": 161
+    "chno": 161,
+    "logo": "https://www.telepoder.online/wp-content/uploads/2024/02/cropped-cropped-Logo-PoderTV2.png"
   },
   {
     "name": "Tele Proyecto TV",
     "url": "https://5790d294af2dc.streamlock.net/Teleproyecto/Teleproyecto/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/LmBxN5x.png",
-    "chno": 162
+    "chno": 162,
+    "logo": "https://imgur.com/LmBxN5x.png"
   },
   {
     "name": "TeleBendicion",
     "url": "https://ss2.tvrdomi.com:1936/telebendicion/telebendicion/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/nh4sNVI.png",
-    "chno": 163
+    "chno": 163,
+    "logo": "https://i.imgur.com/nh4sNVI.png"
   },
   {
     "name": "Telecanal 12",
     "url": "https://edge.essastream.com/telecanal12/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/90cTK8S.png",
-    "chno": 164
+    "chno": 164,
+    "logo": "https://i.imgur.com/90cTK8S.png"
   },
   {
     "name": "Telecanal 28",
     "url": "https://edge.essastream.com/telecanal28/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/hEJ6lZ9.png",
-    "chno": 165
+    "chno": 165,
+    "logo": "https://i.imgur.com/hEJ6lZ9.png"
   },
   {
     "name": "TeleCibaoHD",
     "url": "https://edge.essastream.com/telecibaotv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/IpInp05.png",
-    "chno": 166
+    "chno": 166,
+    "logo": "https://i.imgur.com/IpInp05.png"
   },
   {
     "name": "Telecomercio TV",
     "url": "https://streaming.grupomediosdelnorte.com:19360/telecomerciotv/telecomerciotv.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/FtV5TCs.jpg",
-    "chno": 167
+    "chno": 167,
+    "logo": "https://imgur.com/FtV5TCs.jpg"
   },
   {
     "name": "Telecontacto",
     "url": "https://streaming.grupomediosdelnorte.com:19360/telecontacto/telecontacto.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/TMvV9dF.png",
-    "chno": 168
+    "chno": 168,
+    "logo": "https://i.imgur.com/TMvV9dF.png"
   },
   {
     "name": "Teleimpacto",
     "url": "https://vpss2003.streamprolive.com/hls/live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/dBEysOV.png",
-    "chno": 169
+    "chno": 169,
+    "logo": "https://i.imgur.com/dBEysOV.png"
   },
   {
     "name": "Telemax",
     "url": "https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/QvKmjvV.png",
-    "chno": 170
+    "chno": 170,
+    "logo": "https://i.imgur.com/QvKmjvV.png"
   },
   {
     "name": "Telemedios Canal 8",
     "url": "https://hls.tvabierta.net/hls/008.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/xhEAw7z.png",
-    "chno": 171
+    "chno": 171,
+    "logo": "https://i.imgur.com/xhEAw7z.png"
   },
   {
     "name": "Telemetro TV",
     "url": "https://streamunoapp.com:3366/live/telemetrolive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/Ck2NL0t.png",
-    "chno": 172
+    "chno": 172,
+    "logo": "https://imgur.com/Ck2NL0t.png"
   },
   {
     "name": "Telenews TV",
     "url": "https://stream1.28tv.online/TeleNewsCanal40/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg",
-    "chno": 173
+    "chno": 173,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3878-294x165-FFFFFF.jpg"
   },
   {
     "name": "Telenord 8",
     "url": "https://fox.hostlagarto.com:8081/telenord8/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/1Ei0kB8.png",
-    "chno": 174
+    "chno": 174,
+    "logo": "https://i.imgur.com/1Ei0kB8.png"
   },
   {
     "name": "Telenord 10",
     "url": "https://fox.hostlagarto.com:8081/telenord10/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/1Ei0kB8.png",
-    "chno": 175
+    "chno": 175,
+    "logo": "https://i.imgur.com/1Ei0kB8.png"
   },
   {
     "name": "Telenovisa43",
     "url": "https://fox.hostlagarto.com:8081/telenonisa43/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/iHvf3bR.png",
-    "chno": 176
+    "chno": 176,
+    "logo": "https://i.imgur.com/iHvf3bR.png"
   },
   {
     "name": "TELESIGLO",
     "url": "https://cnn.hostlagarto.com/telesiglo/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2195-294x165-FFFFFF.jpg",
-    "chno": 177
+    "chno": 177,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/2195-294x165-FFFFFF.jpg"
   },
   {
     "name": "Teletur",
     "url": "https://fox.hostlagarto.com:8081/teleturtv/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/Ig4gR93.png",
-    "chno": 178
+    "chno": 178,
+    "logo": "https://i.imgur.com/Ig4gR93.png"
   },
   {
     "name": "Televida",
     "url": "https://cnn.hostlagarto.com/televida/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/S8Zdn41.png",
-    "chno": 179
+    "chno": 179,
+    "logo": "https://i.imgur.com/S8Zdn41.png"
   },
   {
     "name": "Television del Este",
     "url": "https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/mmjbcGr.png",
-    "chno": 180
+    "chno": 180,
+    "logo": "https://i.imgur.com/mmjbcGr.png"
   },
   {
     "name": "Tiguerito TV",
     "url": "https://ss2.tvrdomi.com:1936/tigueritostv/tigueritostv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg",
-    "chno": 181
+    "chno": 181,
+    "logo": "https://dominicanchannels.com/wp-content/uploads/tigueritos-tv.jpg"
   },
   {
     "name": "TNI Canal51",
     "url": "https://ss2.tvrdomi.com:1936/nuevaisabelatv/nuevaisabelatv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/jizId9Z.png",
-    "chno": 182
+    "chno": 182,
+    "logo": "https://i.imgur.com/jizId9Z.png"
   },
   {
     "name": "Tom And Jerry",
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208314/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://gia.tv/streams/pptv/208314.jpg?1750373428",
-    "chno": 183
+    "chno": 183,
+    "logo": "https://gia.tv/streams/pptv/208314.jpg?1750373428"
   },
   {
     "name": "Topical Moon RD",
     "url": "https://sistemastr.tropicalmoonmedia.com/live/56BE17DB16EB76C9F2DDB8346F4DFA4E/30.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3900-294x165-FFFFFF.jpg",
-    "chno": 184
+    "chno": 184,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3900-294x165-FFFFFF.jpg"
   },
   {
     "name": "Tour Spot TV",
     "url": "https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://imgur.com/khj869k.png",
-    "chno": 185
+    "chno": 185,
+    "logo": "https://imgur.com/khj869k.png"
   },
   {
     "name": "Turismo HD",
     "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://gia.tv/streams/pptv/208343.jpg",
-    "chno": 186
+    "chno": 186,
+    "logo": "https://gia.tv/streams/pptv/208343.jpg"
   },
   {
     "name": "Turismo RDTV",
     "url": "https://5790d294af2dc.streamlock.net/yosoyturismotv/live/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg",
-    "chno": 187
+    "chno": 187,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3800-294x165-FFFFFF.jpg"
   },
   {
     "name": "TV 10 San Juan",
     "url": "https://59d39900ebfb8.streamlock.net/tv10sanjuan/tv10sanjuan/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/e2BXUdH.png",
-    "chno": 188
+    "chno": 188,
+    "logo": "https://i.imgur.com/e2BXUdH.png"
   },
   {
     "name": "TV Canal Sur",
@@ -1288,717 +1309,874 @@
     "name": "TV Cotui Canal 31",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tvcotui/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/sMF7JDm.png",
-    "chno": 190
+    "chno": 190,
+    "logo": "https://i.imgur.com/sMF7JDm.png"
   },
   {
     "name": "TV Higuey Digital",
     "url": "https://host.streamingnation.live/p/3467/live/tvhigueylive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/ptQyOMi.png",
-    "chno": 191
+    "chno": 191,
+    "logo": "https://i.imgur.com/ptQyOMi.png"
   },
   {
     "name": "TV Luz",
     "url": "https://host.streamingnation.live/p/3780/live/tvluzlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/FZUQ2WP.png",
-    "chno": 192
+    "chno": 192,
+    "logo": "https://i.imgur.com/FZUQ2WP.png"
   },
   {
     "name": "TV Montana Canal 10",
     "url": "https://183.giatvcdn.com/ssh101/ssh101/tvmontana10tv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/DHyRWc0.png",
-    "chno": 193
+    "chno": 193,
+    "logo": "https://i.imgur.com/DHyRWc0.png"
   },
   {
     "name": "TV Plata",
     "url": "https://ss2.tvrdomi.com:1936/tvplata/tvplata/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/r3urUnn.png",
-    "chno": 194
+    "chno": 194,
+    "logo": "https://i.imgur.com/r3urUnn.png"
   },
   {
     "name": "TVN24",
     "url": "https://edge.essastream.com/vozzmedia/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/bu6bQMa.png",
-    "chno": 195
+    "chno": 195,
+    "logo": "https://i.imgur.com/bu6bQMa.png"
   },
   {
     "name": "TVN",
     "url": "https://5790d294af2dc.streamlock.net/tvn/tvn/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg",
-    "chno": 196
+    "chno": 196,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/4037-294x165-FFFFFF.jpg"
   },
   {
     "name": "TVO",
     "url": "https://videoserver.tmcreativos.com:19360/gkemzxrrmr/gkemzxrrmr.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/MhloaFB.png",
-    "chno": 197
+    "chno": 197,
+    "logo": "https://i.imgur.com/MhloaFB.png"
   },
   {
     "name": "TVS",
     "url": "https://imagenuniversaltv.net:3741/live/tvslive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/a2YX1oj.jpg",
-    "chno": 198
+    "chno": 198,
+    "logo": "https://i.imgur.com/a2YX1oj.jpg"
   },
   {
     "name": "UVA TV",
     "url": "https://www.uvatvhd.com/hls.php?file=live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg",
-    "chno": 199
+    "chno": 199,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3918-294x165-FFFFFF.jpg"
   },
   {
     "name": "Valle Nuevo TV",
     "url": "https://stmv6.voxtvhd.com.br/vallenuevotv/vallenuevotv/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/RvIkFxp.png",
-    "chno": 200
+    "chno": 200,
+    "logo": "https://i.imgur.com/RvIkFxp.png"
   },
   {
     "name": "Vallevision",
     "url": "https://streaming.telecablecentral.com.do/Vallevision/ValleHD/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/lNpgFAU.png",
-    "chno": 201
+    "chno": 201,
+    "logo": "https://i.imgur.com/lNpgFAU.png"
   },
   {
     "name": "Vega Teve",
     "url": "https://cloud5.livescast.com:19360/canalvegateve/canalvegateve.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/jiyMOZx.png",
-    "chno": 202
+    "chno": 202,
+    "logo": "https://i.imgur.com/jiyMOZx.png"
   },
   {
     "name": "Vegavision Canal 18",
     "url": "https://fox.hostlagarto.com:8081/canal26/tracks-v1a1/mono.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/352jxnd.png",
-    "chno": 203
+    "chno": 203,
+    "logo": "https://i.imgur.com/352jxnd.png"
   },
   {
     "name": "Villa Altagracia TV",
     "url": "https://cdn.streamrd.cloud/watch/villa-altagracia-tv.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/uQAeKKa.png",
-    "chno": 204
+    "chno": 204,
+    "logo": "https://i.imgur.com/uQAeKKa.png"
   },
   {
     "name": "Vision 3000",
     "url": "https://ss2.tvrdomi.com:1936/vision3000/vision3000/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/mogsnzp.png",
-    "chno": 205
+    "chno": 205,
+    "logo": "https://i.imgur.com/mogsnzp.png"
   },
   {
     "name": "Vision NDV",
     "url": "https://soportedvb.click:3891/live/visionndvlive.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/4gj5NMa.png",
-    "chno": 206
+    "chno": 206,
+    "logo": "https://i.imgur.com/4gj5NMa.png"
   },
   {
     "name": "VTV Canal 32",
     "url": "https://cnn.livestreaminggroup.info:3507/live/vtv32live.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/qjm4B0J.png",
-    "chno": 207
+    "chno": 207,
+    "logo": "https://i.imgur.com/qjm4B0J.png"
   },
   {
     "name": "Xtra Tv",
     "url": "https://edge.essastream.com/xtratv/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://xtratvrd.com/logo512.png",
-    "chno": 208
+    "chno": 208,
+    "logo": "https://xtratvrd.com/logo512.png"
   },
   {
     "name": "Xtremo Channel",
     "url": "https://ss2.tvrdomi.com:1936/xtremochannel/xtremochannel/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/bvPh0Uq.png",
-    "chno": 209
+    "chno": 209,
+    "logo": "https://i.imgur.com/bvPh0Uq.png"
   },
   {
     "name": "Yunavision",
     "url": "https://tele-stream.telecasa.net/live/st1/yunavision-hd/index.m3u8",
     "group": "República Dominicana",
-    "logo": "https://i.imgur.com/YjceEv5.png",
-    "chno": 210
+    "chno": 210,
+    "logo": "https://i.imgur.com/YjceEv5.png"
   },
   {
     "name": "Zinc Nombre TV",
     "url": "https://5790d294af2dc.streamlock.net/zincnombretv/live/playlist.m3u8",
     "group": "República Dominicana",
-    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3751-294x165-FFFFFF.jpg",
-    "chno": 211
+    "chno": 211,
+    "logo": "https://www.vivalivetv.com/public/files/shows/0/1/3751-294x165-FFFFFF.jpg"
   },
   {
-    "name": "7 Info",
-    "url": "https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8",
+    "name": "RTVE 24 Horas",
+    "url": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
     "group": "Internacional",
-    "chno": 1000
+    "hideUrl": true,
+    "chno": 300,
+    "logo": "https://i.ibb.co/21sXZ3GT/24h.png"
   },
   {
-    "name": "Action Club",
-    "url": "https://jmp2.uk/stvp-FRBD2300001UQ",
+    "name": "CGTN Español",
+    "url": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD2300001UQ_20260528T055208SQUARE.png",
-    "chno": 1001
+    "hideUrl": true,
+    "chno": 301,
+    "logo": "https://i.imgur.com/Poz3xfi.png"
   },
   {
-    "name": "ADN TV+",
-    "url": "https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-gz2sgqzp076kf/adn.m3u8",
+    "name": "CNN en Español",
+    "url": "https://amg00803-cnnfast-amg00803c3-lg-es-5477.playouts.now.amagi.tv/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1002
+    "hideUrl": true,
+    "chno": 302,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg/960px-Logo_de_CNN_en_Espa%C3%B1ol_%282010-2015%29.svg.png"
   },
   {
-    "name": "Africanews",
-    "url": "https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8",
+    "name": "DW Español",
+    "url": "https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/master.m3u8",
     "group": "Internacional",
-    "chno": 1003
+    "hideUrl": true,
+    "chno": 303,
+    "logo": "https://i.imgur.com/8MRNFb9.png"
   },
   {
-    "name": "After Foot TV",
-    "url": "https://jmp2.uk/stvp-FR1100002RF",
+    "name": "France 24 Español",
+    "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1100002RF_20260622T063925SQUARE.png",
-    "chno": 1004
+    "hideUrl": true,
+    "chno": 304,
+    "logo": "https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_FRANCE_24/images/LOGO_HD/image.png"
   },
   {
-    "name": "Allociné",
-    "url": "https://jmp2.uk/plu-6618e3037bcd8600089b62a8.m3u8",
+    "name": "Telesur HD",
+    "url": "https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1005
+    "hideUrl": true,
+    "chno": 305,
+    "logo": "https://i.imgur.com/P50VjRX.png"
   },
   {
-    "name": "BBC Drama",
-    "url": "https://jmp2.uk/plu-60d35a74c63c3c0008df6a90.m3u8",
+    "name": "TVE Internacional",
+    "url": "https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tve/live.livx/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1006
+    "hideUrl": true,
+    "chno": 306,
+    "logo": "https://i.ibb.co/RpKLCMvp/tve.png"
   },
   {
-    "name": "BBC Top Gear France",
-    "url": "https://amg00793-amg00793c45-rakuten-fr-5539.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "beIN Sports XTRA Español",
+    "url": "https://dc1644a9jazgj.cloudfront.net/beIN_Sports_Xtra_Espanol.m3u8",
     "group": "Internacional",
-    "chno": 1007
+    "hideUrl": true,
+    "chno": 307,
+    "logo": "https://i.imgur.com/V562tpO.png"
   },
   {
-    "name": "Blacsktream tv",
-    "url": "https://strhlslb01.streamakaci.tv/str_ntv_ntv/str_ntv_ntv_multi/playlist.m3u8",
+    "name": "eSports Max TV",
+    "url": "https://cdnlive.klicgo.net/esportsmax/live/playlist_dvr.m3u8",
     "group": "Internacional",
-    "chno": 1008
+    "hideUrl": true,
+    "chno": 308,
+    "logo": "https://i.imgur.com/OprRgQN.png"
   },
   {
-    "name": "Box Office Action",
-    "url": "https://jmp2.uk/stvp-FR370000288",
+    "name": "FIFA+ Hispanic America",
+    "url": "https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR370000288_20261006T034039SQUARE.png",
-    "chno": 1009
+    "hideUrl": true,
+    "chno": 309,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_(2025).svg/960px-FIFA%2B_(2025).svg.png"
   },
   {
-    "name": "Box Office Drama",
-    "url": "https://jmp2.uk/stvp-FR3700003N4",
+    "name": "Fox Deportes",
+    "url": "https://live-manifest.production-public.tubi.io/live/d906efca-1302-4e29-b0d9-9a1d7a305d69/playlist.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3700003N4_20250610T011321SQUARE.png",
-    "chno": 1010
+    "hideUrl": true,
+    "chno": 310,
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/FOX_Deportes_logo.png/960px-FOX_Deportes_logo.png"
   },
   {
-    "name": "Box Office Thriller",
-    "url": "https://jmp2.uk/stvp-FR3700001AG",
+    "name": "Pluto TV Deportes",
+    "url": "https://jmp2.uk/plu-5dcde07af1c85b0009b18651.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3700001AG_20260324T034928SQUARE.png",
-    "chno": 1011
+    "hideUrl": true,
+    "chno": 311,
+    "logo": "https://images.pluto.tv/channels/5dcde07af1c85b0009b18651/colorLogoPNG_1766080575034.png"
   },
   {
-    "name": "Brut.",
-    "url": "https://jmp2.uk/stvp-FR700007HY",
+    "name": "Red Bull TV ES",
+    "url": "https://886bd3fbc782459f8de7555d32d7e9ce.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-957-WORBLATAMESFAST-WHALETVPLUS/957/whaletvplus/hls/master/playlist.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR700007HY_20260804T051433SQUARE.png",
-    "chno": 1012
+    "hideUrl": true,
+    "chno": 312,
+    "logo": "https://images.pluto.tv/channels/5e7cb84a172a0f0007da69e4/colorLogoPNG.png"
   },
   {
-    "name": "CGTN Français",
-    "url": "https://amg01314-cgtn-amg01314c2-rakuten-us-1319.playouts.now.amagi.tv/cgtn-fr-rakuten/playlist.m3u8",
+    "name": "Adrenalina Pura TV",
+    "url": "https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8",
     "group": "Internacional",
-    "chno": 1013
+    "hideUrl": true,
+    "chno": 313,
+    "logo": "https://i.imgur.com/Pvid2iH.png"
   },
   {
-    "name": "Champion TV",
-    "url": "https://stream.berosat.live/hls/champion-tv/champion-tv.m3u8",
+    "name": "Cine Friki",
+    "url": "https://d2mr4fu91mjx9m.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-rb0tx75ojbc5u/CineFriki_ES.m3u8",
     "group": "Internacional",
-    "chno": 1014
+    "hideUrl": true,
+    "chno": 314,
+    "logo": "https://i.imgur.com/b3Ospym.png"
   },
   {
-    "name": "Ciné Action by Pluto TV",
-    "url": "https://jmp2.uk/plu-5f8ed1ff5c39700007e2204a.m3u8",
+    "name": "Cine Premiere",
+    "url": "https://jmp2.uk/plu-5cf968040ab7d8f181e6a68b.m3u8",
     "group": "Internacional",
-    "chno": 1015
+    "hideUrl": true,
+    "chno": 315,
+    "logo": "https://i.imgur.com/PdhWTO6.png"
   },
   {
-    "name": "Ciné by Pluto TV",
-    "url": "https://jmp2.uk/plu-5f8ed0f17564a300082b676a.m3u8",
+    "name": "Cine Western (Spain)",
+    "url": "https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8",
     "group": "Internacional",
-    "chno": 1016
+    "hideUrl": true,
+    "chno": 316,
+    "logo": "https://i.imgur.com/2UROzSc.png"
   },
   {
-    "name": "Ciné Catastrophe by Pluto TV",
-    "url": "https://jmp2.uk/plu-65a69ef53af63d000825e0ee.m3u8",
+    "name": "Cinemax",
+    "url": "https://streaming.onnethn.com/CINEMAX/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1017
+    "hideUrl": true,
+    "chno": 317,
+    "logo": "https://i.imgur.com/cZWoJWD.png"
   },
   {
-    "name": "Ciné d'Asie by Pluto TV",
-    "url": "https://jmp2.uk/plu-62f3e2d000418d00070f7dbc.m3u8",
+    "name": "Maxcine",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208138/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1018
+    "hideUrl": true,
+    "chno": 318,
+    "logo": "https://gia.tv/streams/pptv/208138.png"
   },
   {
-    "name": "Ciné Rétro by Pluto TV",
-    "url": "https://jmp2.uk/plu-5f8ed168f72fcd0007e56269.m3u8",
+    "name": "Maxcine 2",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-209163/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1019
+    "hideUrl": true,
+    "chno": 319,
+    "logo": "https://gia.tv/streams/pptv/209163.png"
   },
   {
-    "name": "Ciné Romance by Pluto TV",
-    "url": "https://jmp2.uk/plu-60812fc8539963000707d1e1.m3u8",
+    "name": "Maxcine Comedy",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1020
+    "hideUrl": true,
+    "chno": 320,
+    "logo": "https://gia.tv/streams/pptv/208730.png"
   },
   {
-    "name": "Ciné Sci-Fi by Pluto TV",
-    "url": "https://jmp2.uk/plu-60c34592c911890007f29a73.m3u8",
+    "name": "Maxcine Family",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1021
+    "hideUrl": true,
+    "chno": 321,
+    "logo": "https://gia.tv/streams/pptv/208817.png"
   },
   {
-    "name": "Ciné Thrillers by Pluto TV",
-    "url": "https://jmp2.uk/plu-60c3472a51a2050008dad272.m3u8",
+    "name": "Maxcine Kids",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1022
+    "hideUrl": true,
+    "chno": 322,
+    "logo": "https://gia.tv/streams/pptv/209909.png"
   },
   {
-    "name": "Ciné Western by Pluto TV",
-    "url": "https://jmp2.uk/plu-65cca3e2ec452d0008af3a65.m3u8",
+    "name": "Pluto TV Cine Acción",
+    "url": "https://jmp2.uk/plu-5dcb62e63d4d8f0009f36881.m3u8",
     "group": "Internacional",
-    "chno": 1023
+    "hideUrl": true,
+    "chno": 323,
+    "logo": "https://images.pluto.tv/channels/5dcb62e63d4d8f0009f36881/colorLogoPNG_1760378798093.png"
   },
   {
-    "name": "DAZN Combat",
-    "url": "https://jmp2.uk/plu-64d626ac9b414d000820e2fc.m3u8",
+    "name": "Pluto TV Cine Clásico",
+    "url": "https://jmp2.uk/plu-609059dc63be6e0007b4eca6.m3u8",
     "group": "Internacional",
-    "chno": 1024
+    "hideUrl": true,
+    "chno": 324,
+    "logo": "https://images.pluto.tv/channels/609059dc63be6e0007b4eca6/colorLogoPNG.png"
   },
   {
-    "name": "Detective Conan",
-    "url": "https://jmp2.uk/plu-62f3e8ad2a8e8000077b013d.m3u8",
+    "name": "Pluto TV Cine Comedia LatAm",
+    "url": "https://jmp2.uk/plu-5dcdde78f080d900098550e4.m3u8",
     "group": "Internacional",
-    "chno": 1025
+    "hideUrl": true,
+    "chno": 325,
+    "logo": "https://images.pluto.tv/channels/5f12101f0b12f00007844c7c/colorLogoPNG_1732662798298.png"
   },
   {
-    "name": "Drive TV",
-    "url": "https://amg01796-amg01796c2-rakuten-uk-3887.playouts.now.amagi.tv/playlist.m3u8",
+    "name": "Pluto TV Cine Drama LatAm",
+    "url": "https://jmp2.uk/plu-5dcddfcb229eff00091b6bdf.m3u8",
     "group": "Internacional",
-    "chno": 1026
+    "hideUrl": true,
+    "chno": 326,
+    "logo": "https://images.pluto.tv/channels/5f1210d14ae1f80007bafb1d/colorLogoPNG.png"
   },
   {
-    "name": "Euronews",
-    "url": "https://cdn-euronews.akamaized.net/live/eds/euronews-fr/25026/index.m3u8",
+    "name": "Pluto TV Cine Estelar",
+    "url": "https://jmp2.uk/plu-5dcde437229eff00091b6c30.m3u8",
     "group": "Internacional",
-    "chno": 1027
+    "hideUrl": true,
+    "chno": 327,
+    "logo": "https://images.pluto.tv/channels/5dcde437229eff00091b6c30/colorLogoPNG_1769014514491.png"
   },
   {
-    "name": "FIFA+",
-    "url": "https://jmp2.uk/plu-660c2a2d2433010008df7e92.m3u8",
+    "name": "Pluto TV Cine Suspenso",
+    "url": "https://jmp2.uk/plu-5ddc4e8bcbb9010009b4e84f.m3u8",
     "group": "Internacional",
-    "chno": 1028
+    "hideUrl": true,
+    "chno": 328,
+    "logo": "https://images.pluto.tv/channels/5ddc4e8bcbb9010009b4e84f/colorLogoPNG.png"
   },
   {
-    "name": "Flashpoint",
-    "url": "https://jmp2.uk/plu-66d71ff86b63480008cf15c5.m3u8",
+    "name": "Runtime Español",
+    "url": "https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8",
     "group": "Internacional",
-    "chno": 1029
+    "hideUrl": true,
+    "chno": 329,
+    "logo": "https://i.imgur.com/OMQq19N.png"
   },
   {
-    "name": "France 24",
-    "url": "https://live.france24.com/hls/live/2037179/F24_FR_HI_HLS/master_2300.m3u8",
+    "name": "Archivos Forenses",
+    "url": "https://jmp2.uk/plu-5f984f4a09e92d0007d74647.m3u8",
     "group": "Internacional",
-    "chno": 1030
+    "hideUrl": true,
+    "chno": 330,
+    "logo": "https://i.imgur.com/Pxrl9Ug.png"
   },
   {
-    "name": "Ivoire Channel",
-    "url": "https://video1.getstreamhosting.com:1936/8244/8244/playlist.m3u8",
+    "name": "Misterios sin resolver",
+    "url": "https://jmp2.uk/plu-5f610042272f68000867685b.m3u8",
     "group": "Internacional",
-    "chno": 1031
+    "hideUrl": true,
+    "chno": 331,
+    "logo": "https://i.imgur.com/8mnvubb.png"
   },
   {
-    "name": "L'Equipe",
-    "url": "https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8",
+    "name": "NatureTime LATAM",
+    "url": "https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8",
     "group": "Internacional",
-    "chno": 1032
+    "hideUrl": true,
+    "chno": 332,
+    "logo": "https://i.imgur.com/72JmyjM.png"
   },
   {
-    "name": "MacGyver",
-    "url": "https://jmp2.uk/plu-6245ccd0c6cdb800074632e4.m3u8",
+    "name": "Pluto TV Documentales",
+    "url": "https://jmp2.uk/plu-5ddc503ac7ef120009b101a2.m3u8",
     "group": "Internacional",
-    "chno": 1033
+    "hideUrl": true,
+    "chno": 333,
+    "logo": "https://images.pluto.tv/channels/5ddc503ac7ef120009b101a2/colorLogoPNG_1767716226725.png"
   },
   {
-    "name": "Motus La Chaîne",
-    "url": "https://rakutenaa-fastmedia-motuslachaine-rakuten-547u3.amagi.tv/playlist/rakutenAA-fastmedia-motuslachaine-rakuten/playlist.m3u8",
+    "name": "Pluto TV Historia LatAm",
+    "url": "https://jmp2.uk/plu-5de5758e1a30dc00094fcd6c.m3u8",
     "group": "Internacional",
-    "chno": 1034
+    "hideUrl": true,
+    "chno": 334,
+    "logo": "https://images.pluto.tv/channels/5f1ef1a8cec6be00072a7ac9/colorLogoPNG_1754405659295.png"
   },
   {
-    "name": "Mr Bean Animé",
-    "url": "https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanfrcc-rakutenfr/playlist.m3u8",
+    "name": "Pluto TV Historias de Ultratumba",
+    "url": "https://jmp2.uk/plu-5f4d3696d938c900072679fd.m3u8",
     "group": "Internacional",
-    "chno": 1035
+    "hideUrl": true,
+    "chno": 335,
+    "logo": "https://images.pluto.tv/channels/5f4d3696d938c900072679fd/colorLogoPNG.png"
   },
   {
-    "name": "Nature Time",
-    "url": "https://jmp2.uk/plu-61fc0df14159c40007250432.m3u8",
+    "name": "Pluto TV Naturaleza",
+    "url": "https://jmp2.uk/plu-5dd85eac039bba0009e86d1d.m3u8",
     "group": "Internacional",
-    "chno": 1036
+    "hideUrl": true,
+    "chno": 336,
+    "logo": "https://images.pluto.tv/channels/5dd85eac039bba0009e86d1d/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV 90's Classics",
-    "url": "https://jmp2.uk/plu-66b4990746762a00084c2f78.m3u8",
+    "name": "Comedy Central en Español",
+    "url": "https://jmp2.uk/plu-5cf96dad1652631e36d43320.m3u8",
     "group": "Internacional",
-    "chno": 1037
+    "hideUrl": true,
+    "chno": 337,
+    "logo": "https://i.imgur.com/6xTD3G8.png"
   },
   {
-    "name": "Pluto TV Animaux",
-    "url": "https://jmp2.uk/plu-60925a44f0350600075a1fdc.m3u8",
+    "name": "Comedy Central Pluto TV LatAm",
+    "url": "https://jmp2.uk/plu-5ffcc21a432945000762d06b.m3u8",
     "group": "Internacional",
-    "chno": 1038
+    "hideUrl": true,
+    "chno": 338,
+    "logo": "https://images.pluto.tv/channels/5f357e91b18f0b00073583d2/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Anime GO!",
-    "url": "https://jmp2.uk/plu-691b3669c48674840c3b832a.m3u8",
+    "name": "Comedy Central South Park LatAm",
+    "url": "https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8",
     "group": "Internacional",
-    "chno": 1039
+    "hideUrl": true,
+    "chno": 339,
+    "logo": "https://images.pluto.tv/channels/609ae66b359b270007869ff1/colorLogoPNG_1733160636316.png"
   },
   {
-    "name": "Pluto TV Aventure",
-    "url": "https://jmp2.uk/plu-611e7811eb9daf000764cbfd.m3u8",
+    "name": "CSI en Español",
+    "url": "https://jmp2.uk/plu-604928d54a4f730007ff76bc.m3u8",
     "group": "Internacional",
-    "chno": 1040
+    "hideUrl": true,
+    "chno": 340,
+    "logo": "https://i.imgur.com/ifarQil.png"
   },
   {
-    "name": "Pluto TV Comédie",
-    "url": "https://jmp2.uk/plu-5f8eb91bb9b9e7000817e67f.m3u8",
+    "name": "CSI: Miami LatAm",
+    "url": "https://jmp2.uk/plu-63eb9255c111bc0008fe6ec4.m3u8",
     "group": "Internacional",
-    "chno": 1041
+    "hideUrl": true,
+    "chno": 341,
+    "logo": "https://images.pluto.tv/channels/63eb9c5351f5d000085e8d7e/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Comédies Cultes",
-    "url": "https://jmp2.uk/plu-67b4b2d976a934282e92d71c.m3u8",
+    "name": "MacGyver LatAm",
+    "url": "https://jmp2.uk/plu-63eb95baa99571000898a078.m3u8",
     "group": "Internacional",
-    "chno": 1042
+    "hideUrl": true,
+    "chno": 342,
+    "logo": "https://images.pluto.tv/channels/63eb9dc84e83e70008abea92/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Cuisine",
-    "url": "https://jmp2.uk/plu-5f8ed48146ba9e00078424b6.m3u8",
+    "name": "NCIS LatAm",
+    "url": "https://jmp2.uk/plu-63eb947c4e83e70008ab877b.m3u8",
     "group": "Internacional",
-    "chno": 1043
+    "hideUrl": true,
+    "chno": 343,
+    "logo": "https://images.pluto.tv/channels/63eb9fdda995710008991c54/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV French Collection",
-    "url": "https://jmp2.uk/plu-62f3e0522443200008c567d7.m3u8",
+    "name": "Pluto TV K-Drama",
+    "url": "https://jmp2.uk/plu-6475bfec536e0c0008858e9f.m3u8",
     "group": "Internacional",
-    "chno": 1044
-  },
-  {
-    "name": "Pluto TV Histoire",
-    "url": "https://jmp2.uk/plu-611e771e2f5f180007002224.m3u8",
-    "group": "Internacional",
-    "chno": 1045
-  },
-  {
-    "name": "Pluto TV Inside",
-    "url": "https://jmp2.uk/plu-5f8ed3892ed7bb000741a1d2.m3u8",
-    "group": "Internacional",
-    "chno": 1046
-  },
-  {
-    "name": "Pluto TV Junior",
-    "url": "https://jmp2.uk/plu-5f8ecb336537e8000764a17f.m3u8",
-    "group": "Internacional",
-    "chno": 1047
-  },
-  {
-    "name": "Pluto TV Kids Classics",
-    "url": "https://jmp2.uk/plu-654a58dbf9cc82000868f0fb.m3u8",
-    "group": "Internacional",
-    "chno": 1048
-  },
-  {
-    "name": "Pluto TV Kids Club",
-    "url": "https://jmp2.uk/plu-611e6ddc7fcd580007d1eb5f.m3u8",
-    "group": "Internacional",
-    "chno": 1049
-  },
-  {
-    "name": "Pluto TV Polar",
-    "url": "https://jmp2.uk/plu-5f8ed4dbf6bb0800071ffbcb.m3u8",
-    "group": "Internacional",
-    "chno": 1050
-  },
-  {
-    "name": "Pluto TV Retro Toons",
-    "url": "https://jmp2.uk/plu-611e6a9b4bb5790007a6f0f8.m3u8",
-    "group": "Internacional",
-    "chno": 1051
+    "hideUrl": true,
+    "chno": 344,
+    "logo": "https://images.pluto.tv/channels/6475bfec536e0c0008858e9f/colorLogoPNG.png"
   },
   {
     "name": "Pluto TV Series",
-    "url": "https://jmp2.uk/plu-5f8ed2d1c34c2300073bf02c.m3u8",
+    "url": "https://jmp2.uk/plu-5dcde1317578340009b751d0.m3u8",
     "group": "Internacional",
-    "chno": 1052
+    "hideUrl": true,
+    "chno": 345,
+    "logo": "https://images.pluto.tv/channels/5dcde1317578340009b751d0/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Séries Fantastiques",
-    "url": "https://jmp2.uk/plu-625ec7a1c853fd00073b38fd.m3u8",
+    "name": "Pluto TV Series de Acción",
+    "url": "https://jmp2.uk/plu-6479ff1c17f5e10008ad2797.m3u8",
     "group": "Internacional",
-    "chno": 1053
+    "hideUrl": true,
+    "chno": 346,
+    "logo": "https://images.pluto.tv/channels/6479ff1c17f5e10008ad2797/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Super Kids",
-    "url": "https://jmp2.uk/plu-652557d93fd33c000802f995.m3u8",
+    "name": "Pluto TV Series de Comedia",
+    "url": "https://jmp2.uk/plu-655f626d57fe4a00085c7c3e.m3u8",
     "group": "Internacional",
-    "chno": 1054
+    "hideUrl": true,
+    "chno": 347,
+    "logo": "https://images.pluto.tv/channels/655f626d57fe4a00085c7c3e/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Teen",
-    "url": "https://jmp2.uk/plu-5f8eb99ff17815000784a3b0.m3u8",
+    "name": "Pluto TV Series de Crimen",
+    "url": "https://jmp2.uk/plu-655f62ff954b020008c91ec6.m3u8",
     "group": "Internacional",
-    "chno": 1055
+    "hideUrl": true,
+    "chno": 348,
+    "logo": "https://images.pluto.tv/channels/655f62ff954b020008c91ec6/colorLogoPNG.png"
   },
   {
-    "name": "Pluto TV Toons",
-    "url": "https://jmp2.uk/plu-5f8eba14a4ffb8000764e950.m3u8",
+    "name": "Pluto TV Series de Drama",
+    "url": "https://jmp2.uk/plu-655f636d954b020008c93299.m3u8",
     "group": "Internacional",
-    "chno": 1056
+    "hideUrl": true,
+    "chno": 349,
+    "logo": "https://images.pluto.tv/channels/655f636d954b020008c93299/colorLogoPNG_1765466171343.png"
   },
   {
-    "name": "Pluto TV True Crime",
-    "url": "https://jmp2.uk/plu-5f914f4b36d67d0007a91a04.m3u8",
+    "name": "Pluto TV Series de Otros Continentes",
+    "url": "https://jmp2.uk/plu-6806d570c178637410ae4962.m3u8",
     "group": "Internacional",
-    "chno": 1057
+    "hideUrl": true,
+    "chno": 350,
+    "logo": "https://images.pluto.tv/channels/6806d570c178637410ae4962/colorLogoPNG_1765466496602.png"
   },
   {
-    "name": "Rakuten TV Alerte Cobra",
-    "url": "https://jmp2.uk/stvp-FR3600007GW",
+    "name": "Pluto TV Series de Sci-Fi",
+    "url": "https://jmp2.uk/plu-65662f8a2c46f300088a84cc.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR3600007GW_20261006T034032SQUARE.png",
-    "chno": 1058
+    "hideUrl": true,
+    "chno": 351,
+    "logo": "https://images.pluto.tv/channels/65662f8a2c46f300088a84cc/colorLogoPNG.png"
   },
   {
-    "name": "Rakuten TV Films Action",
-    "url": "https://01ac9352fbfa4204998783d41f9b1a2e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6068/master.m3u8",
+    "name": "Pluto TV Series Retro",
+    "url": "https://jmp2.uk/plu-5de802659167b10009e7deba.m3u8",
     "group": "Internacional",
-    "chno": 1059
+    "hideUrl": true,
+    "chno": 352,
+    "logo": "https://images.pluto.tv/channels/5de802659167b10009e7deba/colorLogoPNG.png"
   },
   {
-    "name": "Rakuten TV Films Comédie",
-    "url": "https://cc9f70371e7144e7acae4de8b5832d7a.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6183/master.m3u8",
+    "name": "Star Trek LatAm",
+    "url": "https://jmp2.uk/plu-5ec5761aabe4690007f6e047.m3u8",
     "group": "Internacional",
-    "chno": 1060
+    "hideUrl": true,
+    "chno": 353,
+    "logo": "https://images.pluto.tv/channels/5efbd39f8c4ce900075d7698/colorLogoPNG.png"
   },
   {
-    "name": "Rakuten TV Films Drames",
-    "url": "https://f396f4db84a54f7bb496b2541477b626.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6095/master.m3u8",
+    "name": "The Walking Dead en Español",
+    "url": "https://jmp2.uk/plu-5e82bb378601b80007b4bd78.m3u8",
     "group": "Internacional",
-    "chno": 1061
+    "hideUrl": true,
+    "chno": 354,
+    "logo": "https://i.imgur.com/h17lAxc.png"
   },
   {
-    "name": "Rakuten TV Films Thriller",
-    "url": "https://thriller-rakuten-tv-fr.fast.rakuten.tv/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6479/master.m3u8",
+    "name": "Pluto TV Novelas",
+    "url": "https://jmp2.uk/plu-5cf96c0222df39f1a338d163.m3u8",
     "group": "Internacional",
-    "chno": 1062
+    "hideUrl": true,
+    "chno": 355,
+    "logo": "https://images.pluto.tv/channels/5f512365abe1f50007d3ff56/colorLogoPNG.png"
   },
   {
-    "name": "Rakuten TV Sci-Fi",
-    "url": "https://jmp2.uk/stvp-FR4100001D0",
+    "name": "Pluto TV Novelas de Mexico",
+    "url": "https://jmp2.uk/plu-6474a7958e3c0a0008b97cae.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR4100001D0_20251125T101552SQUARE.png",
-    "chno": 1063
+    "hideUrl": true,
+    "chno": 356,
+    "logo": "https://images.pluto.tv/channels/6474a7958e3c0a0008b97cae/colorLogoPNG_1765475296297.png"
   },
   {
-    "name": "Rakuten TV Séries Crime",
-    "url": "https://1ffd245e4d30495e9b006502a155479e.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-6214/master.m3u8",
+    "name": "Pluto TV Novelas de Otros Continentes",
+    "url": "https://jmp2.uk/plu-686eed4c677f2f98b4a1ccd4.m3u8",
     "group": "Internacional",
-    "chno": 1064
+    "hideUrl": true,
+    "chno": 357,
+    "logo": "https://images.pluto.tv/channels/686eed4c677f2f98b4a1ccd4/colorLogoPNG_1765466599084.png"
   },
   {
-    "name": "Rakuten TV Top Films France",
-    "url": "https://93ed06eba1ef4cf783b66dc6ea7c4f28.mediatailor.eu-west-1.amazonaws.com/v1/master/0547f18649bd788bec7b67b746e47670f558b6b2/production-LiveChannel-5986/master.m3u8",
+    "name": "Pluto TV Novelas de Venezuela",
+    "url": "https://jmp2.uk/plu-6474a86917f5e100089a0c1c.m3u8",
     "group": "Internacional",
-    "chno": 1065
+    "hideUrl": true,
+    "chno": 358,
+    "logo": "https://images.pluto.tv/channels/6474a86917f5e100089a0c1c/colorLogoPNG_1765471713312.png"
   },
   {
-    "name": "REFLET TV",
-    "url": "https://edge-a3.evrideo.tv/8f37c9f0-fe22-44f4-b64a-76ad11730daf_1000026630_HLS/manifest.m3u8",
+    "name": "Pluto TV Telenovelas Clasicas",
+    "url": "https://jmp2.uk/plu-662a69daa0a74e00087a1c72.m3u8",
     "group": "Internacional",
-    "chno": 1066
+    "hideUrl": true,
+    "chno": 359,
+    "logo": "https://images.pluto.tv/channels/662a69daa0a74e00087a1c72/colorLogoPNG.png"
   },
   {
-    "name": "Revry Europe",
-    "url": "https://03e7e5beea1d42fea576037d67f531eb.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_Revry/playlist.m3u8",
+    "name": "RCN Novelas",
+    "url": "https://cdnlive.klicgo.net/rcnnovelas/live/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1067
+    "hideUrl": true,
+    "chno": 360,
+    "logo": "https://i.imgur.com/9wxdWNQ.png"
   },
   {
-    "name": "Rex chien flic",
-    "url": "https://jmp2.uk/plu-691b332aa4385c191ee44b57.m3u8",
+    "name": "Todo Novelas",
+    "url": "https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8",
     "group": "Internacional",
-    "chno": 1068
+    "hideUrl": true,
+    "chno": 361,
+    "logo": "https://i.imgur.com/NuYwGok.png"
   },
   {
-    "name": "RMC Life",
-    "url": "https://d3dcdjv6dx07iz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-eaaww2dyp3iih/RMC_Life_FR.m3u8",
+    "name": "Avatar: La Leyenda de Aang",
+    "url": "https://jmp2.uk/plu-6759ee82bd523200083b4f0f.m3u8",
     "group": "Internacional",
-    "chno": 1069
+    "hideUrl": true,
+    "chno": 362,
+    "logo": "https://images.pluto.tv/channels/6759ee82bd523200083b4f0f/colorLogoPNG.png"
   },
   {
-    "name": "So Foot+",
-    "url": "https://jmp2.uk/stvp-FR12000040D",
+    "name": "Bob Esponja",
+    "url": "https://jmp2.uk/plu-5f1aca0b4e448e00075e7c5e.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR12000040D_20261013T053916SQUARE.png",
-    "chno": 1070
+    "hideUrl": true,
+    "chno": 363,
+    "logo": "https://images.pluto.tv/channels/5f1aca0b4e448e00075e7c5e/colorLogoPNG.png"
   },
   {
-    "name": "Sony One Blacklist",
-    "url": "https://d1x87j1jmcypab.cloudfront.net/playlist.m3u8",
+    "name": "Clan",
+    "url": "https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8",
     "group": "Internacional",
-    "chno": 1071
+    "hideUrl": true,
+    "chno": 364,
+    "logo": "https://i.ibb.co/vv3FC2Nv/clan.png"
   },
   {
-    "name": "Sony One Favoris",
-    "url": "https://d21fkiqbljd83t.cloudfront.net/playlist.m3u8",
+    "name": "Detective Conan",
+    "url": "https://jmp2.uk/plu-629a066860ef810008267b70.m3u8",
     "group": "Internacional",
-    "chno": 1072
+    "hideUrl": true,
+    "chno": 365,
+    "logo": "https://images.pluto.tv/channels/629a066860ef810008267b70/solidLogoPNG.png?w=512"
   },
   {
-    "name": "Sony One Hits Action",
-    "url": "https://d1tvu4639eiqii.cloudfront.net/playlist.m3u8",
+    "name": "El Chavo TV",
+    "url": "https://183.giatvcdn.com/giatvplayout7/giatv-211465/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1073
+    "hideUrl": true,
+    "chno": 366,
+    "logo": "https://gia.tv/streams/pptv/211465.png"
   },
   {
-    "name": "Sony One Hits Comedie",
-    "url": "https://d3nvxupr08boay.cloudfront.net/playlist.m3u8",
+    "name": "Hey Arnold!",
+    "url": "https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8",
     "group": "Internacional",
-    "chno": 1074
+    "hideUrl": true,
+    "chno": 367,
+    "logo": "https://images.pluto.tv/channels/66c79221b1a34600087e264d/colorLogoPNG.png"
   },
   {
-    "name": "Space Live",
-    "url": "https://jmp2.uk/plu-69b3db536c0414a7ecf564fb.m3u8",
+    "name": "iCarly LatAm",
+    "url": "https://jmp2.uk/plu-620ff0a01f9e8700076c6f9d.m3u8",
     "group": "Internacional",
-    "chno": 1075
+    "hideUrl": true,
+    "chno": 368,
+    "logo": "https://images.pluto.tv/channels/620ff46e0a576e0007dc2f89/colorLogoPNG.png"
   },
   {
-    "name": "Tech & Co",
-    "url": "https://jmp2.uk/stvp-FRBD4100010ZZ",
+    "name": "Las Tortugas Ninja",
+    "url": "https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FRBD4100010ZZ_20241015T042850SQUARE.png",
-    "chno": 1076
+    "hideUrl": true,
+    "chno": 369,
+    "logo": "https://i.imgur.com/urJdNc9.png"
   },
   {
-    "name": "TiVi5 Monde",
-    "url": "https://ott.tv5monde.com/Content/HLS/Live/channel(tivi5)/variant.m3u8",
+    "name": "MAX Anime",
+    "url": "https://cdnlive.klicgo.net/maxanime/live/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1077
+    "hideUrl": true,
+    "chno": 370,
+    "logo": "https://i.imgur.com/Oj3hEBh.jpg"
   },
   {
-    "name": "Top Action",
-    "url": "https://jmp2.uk/stvp-FR1200001N2",
+    "name": "Mr Bean Animated ES",
+    "url": "https://amg00627-amg00627c30-rakuten-es-3990.playouts.now.amagi.tv/playlist/amg00627-banijayfast-mrbeanescc-rakutenes/playlist.m3u8",
     "group": "Internacional",
-    "logo": "https://tvpnlogopeu.samsungcloud.tv/platform/image/sourcelogo/vc/00/02/34/FR1200001N2_20261006T034053SQUARE.png",
-    "chno": 1078
+    "hideUrl": true,
+    "chno": 371,
+    "logo": "https://static.wikia.nocookie.net/logopedia/images/2/25/Mr._Bean_Animated_Series_stacked_logo.png"
   },
   {
-    "name": "Top Gear",
-    "url": "https://jmp2.uk/plu-64c1093824ade50008bd117f.m3u8",
+    "name": "Naruto en Español",
+    "url": "https://jmp2.uk/plu-5ee92e72fb286e0007285fec.m3u8",
     "group": "Internacional",
-    "chno": 1079
+    "hideUrl": true,
+    "chno": 372,
+    "logo": "https://i.imgur.com/hG8F0RY.png"
   },
   {
-    "name": "Tortues Ninja TV",
-    "url": "https://jmp2.uk/plu-5f8ecc1b37867f00071469e9.m3u8",
+    "name": "Naruto Shippuden",
+    "url": "https://jmp2.uk/plu-64c92f965580090008084968.m3u8",
     "group": "Internacional",
-    "chno": 1080
+    "hideUrl": true,
+    "chno": 373,
+    "logo": "https://images.pluto.tv/channels/64c92fea3c3344000869e8a9/colorLogoPNG.png"
   },
   {
-    "name": "Tout le monde déteste Chris",
-    "url": "https://jmp2.uk/plu-67b4b4a21a5ca760802d25fd.m3u8",
+    "name": "Nick Jr. Club LatAm",
+    "url": "https://jmp2.uk/plu-5ddd7cb2cbb9010009b4fe32.m3u8",
     "group": "Internacional",
-    "chno": 1081
+    "hideUrl": true,
+    "chno": 374,
+    "logo": "https://images.pluto.tv/channels/5f121460b73ac6000719fbaf/colorLogoPNG_1748348856602.png"
   },
   {
-    "name": "Travelxp France",
-    "url": "https://travelxp-travelxp-4-fr.rakuten.wurl.tv/playlist.m3u8",
+    "name": "Nick Jr. Latin America",
+    "url": "https://streaming.onnethn.com/NICK_JR/playlist.m3u8",
     "group": "Internacional",
-    "chno": 1082
+    "hideUrl": true,
+    "chno": 375,
+    "logo": "https://i.imgur.com/KT4tdQs.png"
   },
   {
-    "name": "Turbo",
-    "url": "https://jmp2.uk/plu-66f55c3955567d0008ef9b68.m3u8",
+    "name": "Nickelodeon Clasico",
+    "url": "https://jmp2.uk/plu-6824cda00101510f9eeaa011.m3u8",
     "group": "Internacional",
-    "chno": 1083
+    "hideUrl": true,
+    "chno": 376,
+    "logo": "https://images.pluto.tv/channels/5ddd7c348520b40009c347e2/colorLogoPNG_1750157294622.png"
   },
   {
-    "name": "TV5MONDE Chefs",
-    "url": "https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8",
+    "name": "Nickelodeon Teen LatAm",
+    "url": "https://jmp2.uk/plu-5fab09a8749b1a00077d35d2.m3u8",
     "group": "Internacional",
-    "chno": 1084
+    "hideUrl": true,
+    "chno": 377,
+    "logo": "https://images.pluto.tv/channels/60f5fabf0721880007cd50e3/colorLogoPNG_1767888207915.png"
   },
   {
-    "name": "TV5Monde Europe",
-    "url": "https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8",
+    "name": "Nickelodeon Toons LatAm",
+    "url": "https://jmp2.uk/plu-645952687cb4b100084ed52e.m3u8",
     "group": "Internacional",
-    "chno": 1085
+    "hideUrl": true,
+    "chno": 378,
+    "logo": "https://images.pluto.tv/channels/645951c0e94c38000802d2cb/colorLogoPNG_1767888119852.png"
   },
   {
-    "name": "UFC",
-    "url": "https://jmp2.uk/plu-67921b78b83355184c667770.m3u8",
+    "name": "One Piece LatAm",
+    "url": "https://jmp2.uk/plu-5ff4b9ccf938f8000779eb99.m3u8",
     "group": "Internacional",
-    "chno": 1086
+    "hideUrl": true,
+    "chno": 379,
+    "logo": "https://i.imgur.com/XsvbAWR.png"
   },
   {
-    "name": "Voyages & Saveurs",
-    "url": "https://jmp2.uk/plu-680291e38e1ff89c2427aefd.m3u8",
+    "name": "Pluto TV Anime LatAm",
+    "url": "https://jmp2.uk/plu-5dcde17bf6591d0009839e02.m3u8",
     "group": "Internacional",
-    "chno": 1087
+    "hideUrl": true,
+    "chno": 380,
+    "logo": "https://images.pluto.tv/channels/5f12136385bccc00070142ed/colorLogoPNG_1777595293242.png"
   },
   {
-    "name": "Walker Texas Ranger",
-    "url": "https://jmp2.uk/plu-60afa749ac7f3200078adb40.m3u8",
+    "name": "Pluto TV Junior LatAm",
+    "url": "https://jmp2.uk/plu-5dcde2ac4bc6c500094ab45b.m3u8",
     "group": "Internacional",
-    "chno": 1088
+    "hideUrl": true,
+    "chno": 381,
+    "logo": "https://images.pluto.tv/channels/5f12141b146d760007934ea7/colorLogoPNG.png"
   },
   {
-    "name": "Wasabi la chaîne anime",
-    "url": "https://amg01796-amg01796c3-rakuten-uk-2555.playouts.now.amagi.tv/playlist/amg01796-fastmediafast-wasabii-rakutenuk/playlist.m3u8",
+    "name": "Pluto TV Kids Classics",
+    "url": "https://jmp2.uk/plu-609e7e423e9173000706a681.m3u8",
     "group": "Internacional",
-    "chno": 1089
+    "hideUrl": true,
+    "chno": 382,
+    "logo": "https://images.pluto.tv/channels/609e7e423e9173000706a681/colorLogoPNG_1750147033956.png"
   },
   {
-    "name": "Zylo Ciné Nanar",
-    "url": "https://zylo-cinenanar-rakuten.amagi.tv/playlist.m3u8",
+    "name": "Pluto TV Kids LatAm",
+    "url": "https://jmp2.uk/plu-5dd6dae8ce788b0009eaf77b.m3u8",
     "group": "Internacional",
-    "chno": 1090
+    "hideUrl": true,
+    "chno": 383,
+    "logo": "https://images.pluto.tv/channels/5f1214a637c6fd00079c652f/colorLogoPNG.png"
   },
   {
-    "name": "Zylo Ciné Western",
-    "url": "https://amg00711-zylo-amg00711c8-rakuten-uk-2686.playouts.now.amagi.tv/playlist/amg00711-zylofast-cinewestern-rakutenuk/playlist.m3u8",
+    "name": "Rugrats",
+    "url": "https://jmp2.uk/plu-5ea7215005d66d0007e8128a.m3u8",
     "group": "Internacional",
-    "chno": 1091
+    "hideUrl": true,
+    "chno": 384,
+    "logo": "https://images.pluto.tv/channels/5ea7215005d66d0007e8128a/colorLogoPNG.png"
+  },
+  {
+    "name": "MTV Classic LatAm",
+    "url": "https://jmp2.uk/plu-66a11a21a79dea0008aa90ca.m3u8",
+    "group": "Internacional",
+    "hideUrl": true,
+    "chno": 385,
+    "logo": "https://images.pluto.tv/channels/66a01dcb8561260008b0a41d/colorLogoPNG.png"
+  },
+  {
+    "name": "MTV en Español",
+    "url": "https://jmp2.uk/plu-5cf96d351652631e36d4331f.m3u8",
+    "group": "Internacional",
+    "hideUrl": true,
+    "chno": 386,
+    "logo": "https://i.imgur.com/vQWWfyW.png"
+  },
+  {
+    "name": "MTV Flow Latino LatAm",
+    "url": "https://jmp2.uk/plu-62b218fc511d4b00070ddc0c.m3u8",
+    "group": "Internacional",
+    "hideUrl": true,
+    "chno": 387,
+    "logo": "https://images.pluto.tv/channels/62b218fc511d4b00070ddc0c/colorLogoPNG.png"
+  },
+  {
+    "name": "MTV Rocks LatAm",
+    "url": "https://jmp2.uk/plu-66a01b52a4ee27000808ea36.m3u8",
+    "group": "Internacional",
+    "hideUrl": true,
+    "chno": 388,
+    "logo": "https://images.pluto.tv/channels/66a01e07d2d50d0008100d6a/colorLogoPNG.png"
+  },
+  {
+    "name": "Sol Música",
+    "url": "https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8",
+    "group": "Internacional",
+    "hideUrl": true,
+    "chno": 389,
+    "logo": "https://i.imgur.com/rbJrmPw.png"
   }
 ]
